@@ -143,6 +143,13 @@ a.card:hover .go i{transform:translateX(4px)}
 }
 .risk{font-size:11.5px;color:var(--muted);margin:-4px 4px 14px}
 
+/* SNS ボタン（Instagram・YouTube・TikTok） */
+.sns{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:20px}
+.sns .ig{margin-top:0}
+.sns .yt{background:#C4302B;box-shadow:0 12px 26px -12px rgba(196,48,43,.7)}
+.sns .tt{background:#111;box-shadow:0 12px 26px -12px rgba(0,0,0,.6)}
+@media (max-width:380px){.sns .ig{padding:10px 16px 10px 13px;font-size:14px}}
+
 /* 申し込みボタンが2つあるカード（中にリンクを2つ持つので div） */
 .btns{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
 .btns a{
@@ -222,10 +229,20 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
   <p class="overline rise">asagiri navi</p>
   <h1 class="rise"><small>あさぎり</small>仕事とお金の厳選ナビ</h1>
   <p class="bio rise">転職・投資・買取など、調べて良かったサービスだけを紹介しています。製造業・ITエンジニアの転職はマンガで解説。</p>
-  <a class="ig rise" href="https://www.instagram.com/asagiri.navi/" target="_blank" rel="noopener" aria-label="Instagram @asagiri.navi を開く">
+  <div class="sns rise">
+  <a class="ig" href="https://www.instagram.com/asagiri.navi/" target="_blank" rel="noopener" aria-label="Instagram @asagiri.navi を開く">
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5.5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r=".6" fill="currentColor"/></svg>
     @asagiri.navi<span>フォローする</span>
   </a>
+  <a class="ig yt" href="https://www.youtube.com/@%E3%81%82%E3%81%95%E3%81%8E%E3%82%8A%E4%BB%95%E4%BA%8B%E3%81%A8%E3%81%8A%E9%87%91%E3%81%AE%E5%8E%B3%E9%81%B8%E3%83%8A%E3%83%93" target="_blank" rel="noopener" aria-label="YouTube あさぎり仕事とお金の厳選ナビ を開く">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="1.5" y="5" width="21" height="14" rx="4.2" fill="currentColor"/><path d="M10 9.2v5.6l4.8-2.8z" fill="#C4302B"/></svg>
+    YouTube<span>チャンネル登録</span>
+  </a>
+  <a class="ig tt" href="https://www.tiktok.com/@asagirinavi" target="_blank" rel="noopener" aria-label="TikTok @asagirinavi を開く">
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.6 3c.3 2.3 1.7 3.8 4 4v2.8c-1.4.1-2.7-.3-4-1.1v6.1c0 3.9-3.4 6.4-6.9 5.5C6.2 19.5 5 15 7.5 12.4c1.2-1.3 3-1.9 4.8-1.6v2.9c-.6-.2-1.3-.2-1.9 0-1.4.5-2 2.2-1.2 3.5.9 1.5 3.3 1.4 4-.4.2-.4.2-.9.2-1.3V3h3.2z"/></svg>
+    @asagirinavi<span>フォローする</span>
+  </a>
+  </div>
   <ul class="jump rise">
     <li><a href="#video">動画</a></li>
     <li><a href="#career">転職・キャリア</a></li>
@@ -328,6 +345,8 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5.5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r=".6" fill="currentColor"/></svg>
       Instagram
     </a>
+    <a href="https://www.youtube.com/@%E3%81%82%E3%81%95%E3%81%8E%E3%82%8A%E4%BB%95%E4%BA%8B%E3%81%A8%E3%81%8A%E9%87%91%E3%81%AE%E5%8E%B3%E9%81%B8%E3%83%8A%E3%83%93" target="_blank" rel="noopener">YouTube</a>
+    <a href="https://www.tiktok.com/@asagirinavi" target="_blank" rel="noopener">TikTok</a>
     <a href="https://oyajibuki.github.io/">開発したアプリ・ツール</a>
   </div>
   <p>運営：あさぎり（個人開発者）</p>
