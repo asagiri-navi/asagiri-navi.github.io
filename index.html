@@ -143,6 +143,42 @@ a.card:hover .go i{transform:translateX(4px)}
 }
 .risk{font-size:11.5px;color:var(--muted);margin:-4px 4px 14px}
 
+/* 申し込みボタンが2つあるカード（中にリンクを2つ持つので div） */
+.btns{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.btns a{
+  display:inline-flex;align-items:center;gap:8px;padding:9px 15px 9px 16px;border-radius:999px;text-decoration:none;
+  font-size:12.5px;font-weight:700;letter-spacing:.04em;transition:transform .2s ease;
+}
+.btns a i{font-style:normal;font-family:var(--latin)}
+.btns a:hover{transform:translateY(-2px)}
+.btns .main{background:#E8590C;color:#fff;box-shadow:0 10px 22px -12px rgba(232,89,12,.8)}
+.btns .sub{background:rgba(255,255,255,.75);color:var(--ink);border:1px solid var(--hair)}
+.btn-note{display:block;font-size:11.5px;color:var(--muted);margin-top:8px}
+
+/* ---------- 動画（タップで再生。最初は画像だけ読み込む） ---------- */
+.video-main{
+  position:relative;display:block;width:100%;aspect-ratio:16/9;border:0;padding:0;cursor:pointer;
+  border-radius:16px;overflow:hidden;background:#1d2130;box-shadow:0 18px 40px -22px rgba(74,84,130,.6);
+}
+.video-main img{width:100%;height:100%;object-fit:cover;display:block}
+.video-main iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.play{
+  position:absolute;left:50%;top:50%;width:68px;height:48px;margin:-24px 0 0 -34px;border-radius:14px;
+  background:rgba(204,0,0,.92);display:grid;place-items:center;box-shadow:0 8px 20px rgba(0,0,0,.35);
+}
+.play::after{content:"";border-style:solid;border-width:10px 0 10px 17px;border-color:transparent transparent transparent #fff;margin-left:4px}
+.video-title{font-size:14px;font-weight:700;line-height:1.55;margin:10px 4px 0}
+.video-list{display:flex;gap:10px;overflow-x:auto;padding:14px 2px 10px;margin:0 -2px;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch}
+.video-list button{
+  flex:0 0 46%;max-width:200px;scroll-snap-align:start;border:1px solid rgba(255,255,255,.9);background:var(--card);
+  border-radius:12px;padding:0 0 8px;text-align:left;cursor:pointer;font-family:var(--jp);color:var(--ink);overflow:hidden;
+}
+.video-list button[aria-current="true"]{outline:2px solid var(--ink);outline-offset:-2px}
+.video-list img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block}
+.video-list b{display:block;font-size:11px;letter-spacing:.08em;color:var(--ink-soft);margin:6px 9px 0}
+.video-list span{display:block;font-size:12px;line-height:1.45;margin:2px 9px 0}
+.yt-ch{display:inline-flex;align-items:center;gap:8px;margin:6px 4px 0;font-size:12.5px;font-weight:700;color:var(--ink);text-decoration:none;border-bottom:1px solid currentColor;padding-bottom:1px}
+
 .t-career{--tint:var(--lav)}
 .t-money{--tint:var(--sage)}
 .t-life{--tint:var(--peach)}
@@ -191,6 +227,7 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
     @asagiri.navi<span>フォローする</span>
   </a>
   <ul class="jump rise">
+    <li><a href="#video">動画</a></li>
     <li><a href="#career">転職・キャリア</a></li>
     <li><a href="#money">お金・投資</a></li>
     <li><a href="#life">暮らし・買取</a></li>
@@ -208,23 +245,55 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
   カテゴリを足すときは section を複製し、上の .jump にもリンクを1行足す。
 -->
 
+<!--
+  ▼ 動画を足すとき：.video-list に button を1つ足す（data-id は YouTube の動画ID）。
+  一番上に表示するのは、最初の button（aria-current="true"）。
+-->
+<section id="video">
+  <div class="sec-head"><span class="num">▶</span><h2>製造業の転職マンガ（動画）</h2></div>
+  <p class="sec-note">製造業で長く働いてきた人たちの、転職の物語。タップで再生します。どの話もフィクションです。</p>
+
+  <button class="video-main" id="video-main" type="button" aria-label="動画を再生する">
+    <img id="video-main-img" src="https://i.ytimg.com/vi/3iImQ3tady4/hqdefault.jpg" alt="" width="480" height="360">
+    <span class="play" aria-hidden="true"></span>
+  </button>
+  <p class="video-title" id="video-title">第2話　「細かすぎる」と煙たがられた品質管理28年の52歳</p>
+
+  <div class="video-list" id="video-list">
+    <button type="button" data-id="3iImQ3tady4" aria-current="true"><img src="https://i.ytimg.com/vi/3iImQ3tady4/mqdefault.jpg" alt="" loading="lazy"><b>第2話</b><span>「細かすぎる」と煙たがられた品質管理28年の52歳</span></button>
+    <button type="button" data-id="HCQxEbNXx2U"><img src="https://i.ytimg.com/vi/HCQxEbNXx2U/mqdefault.jpg" alt="" loading="lazy"><b>第1話</b><span>「工場勤務、ですね？」保全ひと筋25年の49歳</span></button>
+    <button type="button" data-id="3hQw_rr_vFw"><img src="https://i.ytimg.com/vi/3hQw_rr_vFw/mqdefault.jpg" alt="" loading="lazy"><b>第3話</b><span>工場閉鎖を通告された55歳</span></button>
+    <button type="button" data-id="JH5ygOESDcw"><img src="https://i.ytimg.com/vi/JH5ygOESDcw/mqdefault.jpg" alt="" loading="lazy"><b>第4話</b><span>給料4割減を提示された精密研削35年の58歳</span></button>
+    <button type="button" data-id="Tc6x59tm7Gk"><img src="https://i.ytimg.com/vi/Tc6x59tm7Gk/mqdefault.jpg" alt="" loading="lazy"><b>第5話</b><span>20年夜勤を続けたプレスラインの48歳</span></button>
+    <button type="button" data-id="pzFEdUUmFoY"><img src="https://i.ytimg.com/vi/pzFEdUUmFoY/mqdefault.jpg" alt="" loading="lazy"><b>第6話</b><span>単身赴任8年、生産技術の45歳</span></button>
+  </div>
+  <a class="yt-ch" href="https://www.youtube.com/@%E3%81%82%E3%81%95%E3%81%8E%E3%82%8A%E4%BB%95%E4%BA%8B%E3%81%A8%E3%81%8A%E9%87%91%E3%81%AE%E5%8E%B3%E9%81%B8%E3%83%8A%E3%83%93" target="_blank" rel="noopener">YouTube チャンネルで全話を見る →</a>
+</section>
+
 <section id="career">
   <div class="sec-head"><span class="num">01</span><h2>転職・キャリア</h2></div>
   <p class="sec-note">製造業・ITエンジニア向けの無料キャリア相談。マンガで流れが分かります。</p>
 
-  <a class="card t-career" href="https://makersjob.netlify.app/">
+  <div class="card t-career">
     <span class="kicker">製造業の転職</span>
     <span class="name">メーカーズジョブ</span>
-    <span class="desc">生産技術・設計・品質など、製造業の技術職経験者のための無料キャリア面談。マンガ全7話で相談の流れを正直に解説。</span>
-    <span class="go">マンガと対象チェックを見る <i>→</i></span>
-  </a>
+    <span class="desc">生産技術・設計・品質保証など、製造業の技術職経験者のための無料キャリア面談。在職中でも相談できます。</span>
+    <div class="btns">
+      <a class="main" href="https://px.a8.net/svt/ejp?a8mat=4BEQI0+13W32Y+5B0Y+TRVYQ" target="_blank" rel="sponsored noopener">無料面談に申し込む <i>→</i></a>
+      <a class="sub" href="https://makersjob.netlify.app/">マンガと対象チェック <i>→</i></a>
+    </div>
+    <span class="btn-note">申し込むと、公式から確認の電話があります。対象か迷う方は「対象チェック（3問）」から。</span>
+  </div>
 
-  <a class="card t-career" href="https://asagiri-navi.github.io/techgo-lp/">
+  <div class="card t-career">
     <span class="kicker">ITエンジニアの転職</span>
     <span class="name">TechGo</span>
     <span class="desc">ITエンジニア経験者向けの無料キャリア面談。マンガ全4話で相談の流れを解説。</span>
-    <span class="go">マンガと対象チェックはこちら <i>→</i></span>
-  </a>
+    <div class="btns">
+      <a class="main" href="https://px.a8.net/svt/ejp?a8mat=4BGAUY+7VECQA+5B0Y+HWAG2" target="_blank" rel="sponsored noopener">無料面談に申し込む <i>→</i></a>
+      <a class="sub" href="https://asagiri-navi.github.io/techgo-lp/">マンガと対象チェック <i>→</i></a>
+    </div>
+  </div>
 </section>
 
 <section id="money">
@@ -266,5 +335,24 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
 </footer>
 
 </div>
+<script>
+(function(){
+  var main=document.getElementById("video-main"),img=document.getElementById("video-main-img"),
+      title=document.getElementById("video-title"),list=document.getElementById("video-list");
+  if(!main||!list)return;
+  var cur=list.querySelector('[aria-current="true"]');
+  function play(id){
+    main.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&rel=0&playsinline=1" title="YouTube 動画" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>';
+  }
+  main.addEventListener("click",function(){ if(!main.querySelector("iframe")) play(cur.dataset.id); });
+  list.addEventListener("click",function(e){
+    var b=e.target.closest("button"); if(!b)return;
+    cur.removeAttribute("aria-current"); b.setAttribute("aria-current","true"); cur=b;
+    title.textContent=b.querySelector("b").textContent+"　"+b.querySelector("span").textContent;
+    play(b.dataset.id);
+    main.scrollIntoView({behavior:"smooth",block:"center"});
+  });
+})();
+</script>
 </body>
 </html>
