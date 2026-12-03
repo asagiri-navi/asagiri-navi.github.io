@@ -1,0 +1,570 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>TOSSY（トッシー）紹介マンガ｜まずはデモ取引で練習できる投資アプリ</title>
+<meta name="description" content="投資に興味はあるけど、損失が怖い。そんな29歳会社員が、デモ取引で練習し、自分の傾向を知って、少額から無理のない範囲で始めるまでのマンガ。DMM.com証券の投資アプリ「TOSSY」紹介ページ（PR）。" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet" />
+<style>
+:root {
+--bg: #f4f5f7;
+--surface: #ffffff;
+--ink: #1c2430;
+--ink-soft: #45505f;
+--line: #d9dee6;
+--navy: #12294d;
+--navy-deep: #0b1c36;
+--accent: #1d6fb8;
+--accent-ink: #ffffff;
+--band: #eef2f7;
+--chip-narr: #5b6b80;
+--chip-kenta: #1d6fb8;
+--chip-friend: #8a6d1f;
+--risk-bg: #fff6da;
+--risk-border: #d9a400;
+--risk-ink: #4a3800;
+--risk-head: #7a5c00;
+--note: #66707d;
+--cta: #12294d;
+--cta-ink: #ffffff;
+}
+@media (prefers-color-scheme: dark) {
+:root {
+--bg: #0d1420;
+--surface: #16202f;
+--ink: #e8edf4;
+--ink-soft: #b3bfce;
+--line: #2b3a4f;
+--navy: #0b1c36;
+--navy-deep: #060f1f;
+--accent: #6db3e8;
+--band: #1b293d;
+--chip-narr: #7e90a8;
+--chip-kenta: #3d8bd1;
+--chip-friend: #c2a44a;
+--risk-bg: #3a2f08;
+--risk-border: #d9a400;
+--risk-ink: #ffeeb3;
+--risk-head: #ffd94d;
+--note: #93a1b3;
+--cta: #e8edf4;
+--cta-ink: #0b1c36;
+}
+}
+* { box-sizing: border-box;}
+html { -webkit-text-size-adjust: 100%;}
+body {
+margin: 0;
+background: var(--bg);
+color: var(--ink);
+font-family: "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+font-size: 16px;
+line-height: 1.8;
+}
+img { display: block; max-width: 100%;}
+a { color: var(--accent);}
+.wrap { max-width: 760px; margin: 0 auto; padding: 0 16px 64px;}
+
+/* PR bar */
+.pr-bar {
+background: var(--navy-deep);
+color: #fff;
+padding: 10px 16px;
+font-size: 13px;
+line-height: 1.6;
+}
+.pr-bar .inner { max-width: 760px; margin: 0 auto; display: flex; gap: 10px; align-items: flex-start;}
+.pr-badge {
+flex: 0 0 auto;
+background: #fff;
+color: var(--navy-deep);
+font-weight: 900;
+font-size: 13px;
+padding: 2px 10px;
+border-radius: 4px;
+letter-spacing:.06em;
+margin-top: 1px;
+}
+.pr-bar p { margin: 0;}
+
+/* Hero */
+.hero {
+background: var(--navy);
+color: #fff;
+padding: 34px 20px 30px;
+margin: 0 -16px;
+}
+.hero .service {
+font-size: 13px;
+font-weight: 700;
+letter-spacing:.08em;
+opacity:.85;
+margin: 0 0 10px;
+}
+.hero h1 {
+font-size: 27px;
+line-height: 1.45;
+font-weight: 900;
+margin: 0 0 14px;
+}
+.hero h1 .hl { color: #ffd94d;}
+.hero .lead { font-size: 15.5px; line-height: 1.85; margin: 0 0 14px; opacity:.96;}
+.hero .credit {
+font-size: 12.5px;
+line-height: 1.7;
+border-top: 1px solid rgba(255,255,255,.28);
+padding-top: 12px;
+margin: 0;
+opacity:.9;
+}
+
+/* Risk box */
+.risk {
+background: var(--risk-bg);
+border: 2px solid var(--risk-border);
+border-radius: 10px;
+padding: 18px 18px 14px;
+margin: 22px 0;
+}
+.risk h2 {
+margin: 0 0 10px;
+font-size: 18px;
+font-weight: 900;
+color: var(--risk-head);
+line-height: 1.5;
+}
+.risk ul { margin: 0; padding-left: 1.2em;}
+.risk li { font-size: 15px; font-weight: 500; color: var(--risk-ink); line-height: 1.75; margin-bottom: 6px;}
+.risk li:last-child { margin-bottom: 4px;}
+.risk strong { font-weight: 900;}
+
+/* CTA */
+.cta-block { text-align: center; margin: 26px 0 8px;}
+.cta-btn {
+display: block;
+background: var(--cta);
+color: var(--cta-ink);
+text-decoration: none;
+font-weight: 900;
+font-size: 17px;
+line-height: 1.5;
+padding: 16px 20px;
+border-radius: 10px;
+}
+.cta-btn small { display: block; font-weight: 500; font-size: 12.5px; opacity:.85; margin-top: 2px;}
+.cta-note { font-size: 12px; color: var(--note); margin: 8px 0 0; line-height: 1.7;}
+
+/* Sections */
+section { margin-top: 44px;}
+.sec-head { margin: 0 0 6px;}
+.sec-head h2 {
+font-size: 22px;
+font-weight: 900;
+line-height: 1.5;
+margin: 0;
+padding-left: 12px;
+border-left: 6px solid var(--navy);
+}
+@media (prefers-color-scheme: dark) {.sec-head h2 { border-left-color: var(--accent);}}
+.sec-intro { font-size: 15px; color: var(--ink-soft); margin: 8px 0 18px;}
+
+/* Manga */
+.episode { margin-top: 30px;}
+.episode-head {
+background: var(--navy);
+color: #fff;
+border-radius: 8px;
+padding: 12px 16px;
+display: flex;
+align-items: baseline;
+gap: 12px;
+flex-wrap: wrap;
+}
+.episode-head .ep-no { font-size: 13px; font-weight: 900; letter-spacing:.1em; color: #ffd94d; white-space: nowrap;}
+.episode-head h3 { font-size: 18px; font-weight: 900; margin: 0; line-height: 1.5;}
+.panel { margin: 18px 0 0;}
+.panel figure { margin: 0;}
+.panel img {
+width: 100%;
+height: auto;
+border-radius: 6px;
+border: 1px solid var(--line);
+}
+.caption {
+background: var(--band);
+border-radius: 0 0 6px 6px;
+margin-top: -4px;
+padding: 12px 14px;
+font-size: 14.5px;
+line-height: 1.8;
+}
+.caption p { margin: 0 0 6px;}
+.caption p:last-child { margin-bottom: 0;}
+.who {
+display: inline-block;
+font-size: 11.5px;
+font-weight: 900;
+color: #fff;
+background: var(--chip-narr);
+border-radius: 3px;
+padding: 1px 8px;
+margin-right: 8px;
+vertical-align: 2px;
+letter-spacing:.04em;
+white-space: nowrap;
+}
+.who.kenta { background: var(--chip-kenta);}
+.who.friend { background: var(--chip-friend);}
+.manga-note { font-size: 12px; color: var(--note); line-height: 1.7; margin: 14px 0 0;}
+
+/* Features */
+.feature {
+background: var(--surface);
+border: 1px solid var(--line);
+border-radius: 10px;
+padding: 20px 18px;
+margin-bottom: 14px;
+}
+.feature .num {
+display: inline-block;
+font-size: 12px;
+font-weight: 900;
+letter-spacing:.08em;
+color: var(--accent);
+margin-bottom: 4px;
+}
+.feature h3 { font-size: 17.5px; font-weight: 900; margin: 0 0 8px; line-height: 1.55;}
+.feature p { font-size: 14.5px; margin: 0 0 8px; line-height: 1.8;}
+.feature .f-note {
+font-size: 12.5px;
+color: var(--note);
+border-top: 1px dashed var(--line);
+padding-top: 8px;
+margin: 10px 0 0;
+line-height: 1.7;
+}
+
+/* Benefit */
+.benefit {
+background: var(--surface);
+border: 1px solid var(--line);
+border-radius: 10px;
+padding: 20px 18px;
+}
+.benefit h3 { font-size: 17.5px; font-weight: 900; margin: 0 0 10px; line-height: 1.55;}
+.benefit ul { margin: 0 0 10px; padding-left: 1.2em;}
+.benefit li { font-size: 15px; margin-bottom: 6px; line-height: 1.75;}
+.benefit .f-note { font-size: 12.5px; color: var(--note); margin: 0; line-height: 1.7;}
+
+/* Steps */
+.steps { counter-reset: step; display: grid; gap: 12px;}
+.step {
+background: var(--surface);
+border: 1px solid var(--line);
+border-radius: 10px;
+padding: 16px 18px;
+display: flex;
+gap: 14px;
+align-items: flex-start;
+}
+.step .no {
+flex: 0 0 auto;
+width: 40px; height: 40px;
+border-radius: 50%;
+background: var(--navy);
+color: #fff;
+font-weight: 900;
+font-size: 18px;
+display: flex; align-items: center; justify-content: center;
+margin-top: 2px;
+}
+@media (prefers-color-scheme: dark) {.step .no { background: var(--accent); color: #0b1c36;}}
+.step h3 { font-size: 16.5px; font-weight: 900; margin: 0 0 4px; line-height: 1.5;}
+.step p { font-size: 14px; color: var(--ink-soft); margin: 0; line-height: 1.75;}
+.steps-note { font-size: 13px; font-weight: 700; margin: 12px 0 0; line-height: 1.75;}
+
+/* FAQ */
+.faq-item {
+background: var(--surface);
+border: 1px solid var(--line);
+border-radius: 10px;
+margin-bottom: 10px;
+overflow: hidden;
+}
+.faq-item summary {
+cursor: pointer;
+font-weight: 900;
+font-size: 15.5px;
+line-height: 1.6;
+padding: 15px 42px 15px 16px;
+list-style: none;
+position: relative;
+}
+.faq-item summary::-webkit-details-marker { display: none;}
+.faq-item summary::after {
+content: "＋";
+position: absolute;
+right: 16px; top: 50%;
+transform: translateY(-50%);
+color: var(--accent);
+font-weight: 900;
+}
+.faq-item[open] summary::after { content: "－";}
+.faq-item .a { padding: 0 16px 16px; font-size: 14.5px; line-height: 1.85; color: var(--ink-soft);}
+.faq-item .a p { margin: 0;}
+
+/* Footer */
+footer {
+margin-top: 52px;
+border-top: 1px solid var(--line);
+padding-top: 20px;
+font-size: 12px;
+color: var(--note);
+line-height: 1.8;
+}
+footer p { margin: 0 0 10px;}
+footer .co { font-size: 13px; color: var(--ink-soft); font-weight: 700;}
+</style>
+</head>
+<body>
+<!-- PR表示（ファーストビュー） -->
+<div class="pr-bar">
+<div class="inner">
+<span class="pr-badge">広告・PR</span>
+<p>このページはアフィリエイト広告（PR）を含みます。株式会社DMM.com証券の投資アプリ「TOSSY（トッシー）」の紹介ページです。</p>
+</div>
+</div>
+
+<div class="wrap">
+<!-- ヒーロー -->
+<header class="hero">
+<p class="service">投資アプリ TOSSY（トッシー）｜株式会社DMM.com証券</p>
+<h1>投資に興味はある。<br />でも、いきなり自分の資金で<br />始めるのは<span class="hl">怖い</span>。</h1>
+<p class="lead">だから主人公は、まず「デモ取引」で練習することから始めました。株式・為替（FX）・暗号資産・株価指数・商品資源（金や原油）などの差金決済取引（CFD等）がアプリひとつでできる「TOSSY」を題材に、損失への不安と向き合う29歳会社員の物語をマンガで描きます。</p>
+<p class="credit">運営：株式会社DMM.com証券<br />DMM.com証券はFX取引高4年連続世界1位（ファイナンス・マグネイト社調べ、2022年〜2025年）</p>
+</header>
+
+<!-- リスクボックス（ヒーロー直下） -->
+<div class="risk" role="note" aria-label="投資に関する重要なお知らせ">
+<h2>⚠ 投資に関する重要なお知らせ（最初にお読みください）</h2>
+<ul>
+<li>TOSSYで取り扱うのは<strong>差金決済取引</strong>です。<strong>元本保証はありません。</strong></li>
+<li>価格変動やレバレッジの影響により損失が発生し、<strong>場合によっては預けた資金以上の損失が生じる可能性</strong>があります。</li>
+<li>始める場合は、生活費とは分けた<strong>余裕資金の範囲</strong>で、取引の仕組みを十分に理解してからにしてください。</li>
+<li>手数料・リスク等の詳細は、<a href="https://px.a8.net/svt/ejp?a8mat=4BEPQ7+GO79E+1WP2+1HL85U" target="_blank" rel="noopener sponsored">公式サイト</a>の説明を十分に確認してください。</li>
+</ul>
+</div>
+
+<div class="cta-block">
+<a class="cta-btn" href="https://px.a8.net/svt/ejp?a8mat=4BEPQ7+GO79E+1WP2+1HL85U" target="_blank" rel="noopener sponsored">公式サイトでTOSSYの詳細を確認する<small>株式会社DMM.com証券「TOSSY」公式サイトへ移動します</small></a>
+<p class="cta-note">※申込みの前に、上記の「投資に関する重要なお知らせ」と公式サイトのリスク説明をご確認ください。</p>
+</div>
+
+<!-- マンガ -->
+<section aria-label="紹介マンガ">
+<div class="sec-head"><h2>マンガで読む「怖さと向き合う、はじめの一歩」</h2></div>
+<p class="sec-intro">主人公は29歳の会社員・健太。投資に興味はあるものの、損失が怖くて一歩を踏み出せずにいました。全4話の物語です。</p>
+
+<div class="episode">
+<div class="episode-head"><span class="ep-no">第1話</span><h3>興味はある。でも、怖い</h3></div>
+
+<div class="panel"><figure><img src="assets/ep1-p1.jpg" alt="夜のオフィスで一人、スマートフォンの投資ニュースを見つめる健太" loading="lazy" /></figure>
+<div class="caption"><p><span class="who">ナレーション</span>健太、29歳。都内の会社で働く会社員。最近、社内でも投資の話題を耳にすることが増えてきた。</p></div></div>
+
+<div class="panel"><figure><img src="assets/ep1-p2.jpg" alt="居酒屋で、投資アプリの画面を見せる友人と、それを聞く健太" loading="lazy" /></figure>
+<div class="caption"><p><span class="who friend">友人</span>「俺、スマホのアプリで投資を始めたんだ」</p><p><span class="who kenta">健太</span>「へえ、そうなんだ。……俺も興味はあるんだけどね」</p></div></div>
+
+<div class="panel"><figure><img src="assets/ep1-p3.jpg" alt="自宅で通帳とスマートフォンを見つめ、不安そうな表情の健太" loading="lazy" /></figure>
+<div class="caption"><p><span class="who kenta">健太</span>「値下がりして、コツコツ貯めたお金が減ってしまったら……。その“怖さ”が、ずっと引っかかっていた」</p></div></div>
+
+<div class="panel"><figure><img src="assets/ep1-p4.jpg" alt="自宅のソファで、デモ取引ができる投資アプリを見つけた健太" loading="lazy" /></figure>
+<div class="caption"><p><span class="who">ナレーション</span>ある夜、健太は「デモ取引」ができる投資アプリを見つける。株式や為替、暗号資産まで扱う、DMM.com証券の「TOSSY」だった。</p></div></div>
+</div>
+
+<div class="episode">
+<div class="episode-head"><span class="ep-no">第2話</span><h3>まずデモで、試してみる</h3></div>
+
+<div class="panel"><figure><img src="assets/ep2-p1.jpg" alt="自宅のソファでデモ取引を始める健太" loading="lazy" /></figure>
+<div class="caption"><p><span class="who">ナレーション</span>TOSSYのデモ取引は、自分の資金を使わず、本取引と同様の操作感で練習できる仕組み。健太はその夜、デモから始めてみた。</p></div></div>
+
+<div class="panel"><figure><img src="assets/ep2-p2.jpg" alt="デモ取引で買い操作をし、チャートを見つめる健太" loading="lazy" /></figure>
+<div class="caption"><p><span class="who kenta">健太</span>「買う・売るの操作はシンプルだ。チャートの見方も、実際に触りながらなら少しずつ分かってくる」</p></div></div>
+
+<div class="panel"><figure><img src="assets/ep2-p3.jpg" alt="翌朝、値下がりしたチャートと含み損を見て緊張した表情の健太" loading="lazy" /></figure>
+<div class="caption"><p><span class="who kenta">健太</span>「……下がった。含み損だ。デモのお金でも、数字が減るとこんなにドキッとするのか」</p></div></div>
+
+<div class="panel"><figure><img src="assets/ep2-p4.jpg" alt="デモ取引の気づきをノートに書き留める健太" loading="lazy" /></figure>
+<div class="caption"><p><span class="who">ナレーション</span>値動きの速さも、動揺する自分の気持ちも、本取引の前にデモで落ち着いて確かめられた。それが健太には大きかった。</p></div></div>
+</div>
+
+<div class="episode">
+<div class="episode-head"><span class="ep-no">第3話</span><h3>自分の「傾向」を知る</h3></div>
+
+<div class="panel"><figure><img src="assets/ep3-p1.jpg" alt="勝率分析の画面を見つめる健太" loading="lazy" /></figure>
+<div class="caption"><p><span class="who">ナレーション</span>TOSSYには、自分の投資スコアが分かる「勝率分析」がある。健太はデモ取引の結果を振り返ってみた。</p></div></div>
+
+<div class="panel"><figure><img src="assets/ep3-p2.jpg" alt="自分の取引のクセに気づき、考え込む健太" loading="lazy" /></figure>
+<div class="caption"><p><span class="who kenta">健太</span>「上がると慌てて売って、下がると“戻るかも”と持ち続けてしまう。俺のクセ、そのままだな……」</p></div></div>
+
+<div class="panel"><figure><img src="assets/ep3-p3.jpg" alt="ランキング画面で他のユーザーと自分の勝率を比べる健太" loading="lazy" /></figure>
+<div class="caption"><p><span class="who">ナレーション</span>「ランキング」では、勝率を他のユーザーと比べることもできる。自分の位置は、まだ下のほうだった。</p></div></div>
+
+<div class="panel"><figure><img src="assets/ep3-p4.jpg" alt="ノートに自分のルールを書き、少額の予算を分けて用意する健太" loading="lazy" /></figure>
+<div class="caption"><p><span class="who kenta">健太</span>「上手なやり方より先に、“自分のクセ”を知ることが大事なんだな。本取引をするなら、余裕資金の範囲で、少額から」</p></div></div>
+</div>
+
+<div class="episode">
+<div class="episode-head"><span class="ep-no">第4話</span><h3>無理のない範囲で、始める</h3></div>
+
+<div class="panel"><figure><img src="assets/ep4-p1.jpg" alt="スマートフォンで本人確認をしながらアカウント登録を進める健太" loading="lazy" /></figure>
+<div class="caption"><p><span class="who">ナレーション</span>本取引のアカウント登録は3ステップ。本人確認の手続きを済ませ、審査の結果を待った。</p></div></div>
+
+<div class="panel"><figure><img src="assets/ep4-p2.jpg" alt="自宅で落ち着いた様子で少額の本取引を行う健太" loading="lazy" /></figure>
+<div class="caption"><p><span class="who kenta">健太</span>「本取引は、決めた予算の中の少額から。生活費には手をつけない。それが俺のルール」</p></div></div>
+
+<div class="panel"><figure><img src="assets/ep4-p3.jpg" alt="通勤電車で短時間だけチャートを確認し、スマートフォンをしまって窓の外を見る健太" loading="lazy" /></figure>
+<div class="caption"><p><span class="who">ナレーション</span>数週間後。値動きのチェックは短時間で済ませ、普段の生活を優先する。慌てて売買しないことも、ルールのひとつになった。</p></div></div>
+
+<div class="panel"><figure><img src="assets/ep4-p4.jpg" alt="夕暮れの住宅街を、穏やかな表情で歩いて帰る健太" loading="lazy" /></figure>
+<div class="caption"><p><span class="who kenta">健太</span>「怖さが消えたわけじゃない。でも、仕組みと自分のクセを知って、“分からない怖さ”は小さくなった」</p><p><span class="who">ナレーション</span>健太の小さな一歩は、学びながら続いていく。</p></div></div>
+</div>
+
+<p class="manga-note">※掲載のマンガは、TOSSYの利用イメージを描いたオリジナルのフィクションです。登場人物の体験は一例であり、投資の成果を示すものではありません。デモ取引の結果が、本取引の結果と一致するわけではありません。</p>
+</section>
+
+<!-- 4つの魅力 -->
+<section aria-label="TOSSYの4つの魅力">
+<div class="sec-head"><h2>TOSSYの4つの特徴</h2></div>
+<p class="sec-intro">サービスの特徴とあわせて、各項目の注意点も添えています。</p>
+
+<div class="feature">
+<span class="num">特徴 1</span>
+<h3>デモ取引と本取引が、ひとつのアプリで</h3>
+<p>デモ取引では、自分の資金を使わずに、本取引と同様の操作感で取引の練習ができます。操作や値動きの感覚を、本取引の前に確認できます。</p>
+<p class="f-note">注意：デモ取引は練習用です。本取引では実際の価格変動により損失が生じる場合があります。デモで慣れた操作感が、本取引での損失を防ぐわけではありません。</p>
+</div>
+
+<div class="feature">
+<span class="num">特徴 2</span>
+<h3>「勝率分析」と「ランキング」で自分の傾向を知る</h3>
+<p>投資スコアが分かる「勝率分析」で自分の取引を振り返ることができ、「ランキング」で勝率を他のユーザーと比べることもできます。</p>
+<p class="f-note">注意：過去の取引結果や他のユーザーの成績は、将来の取引成果を示すものではありません。振り返りは自己理解のための材料としてご活用ください。</p>
+</div>
+
+<div class="feature">
+<span class="num">特徴 3</span>
+<h3>140円〜の少額投資が可能</h3>
+<p>銘柄や価格の条件によっては、140円〜の少額から投資を始めることができます。</p>
+<p class="f-note">注意：140円〜は、トルコリラが1通貨3.5円以下の場合の例示です。実際の必要資金は銘柄・価格・取引条件により異なります。また、少額の投資でも価格変動により損失が生じる場合があります。</p>
+</div>
+
+<div class="feature">
+<span class="num">特徴 4</span>
+<h3>問い合わせはLINEとメールで</h3>
+<p>分からないことがあれば、LINEとメールで問い合わせができます。</p>
+<p class="f-note">注意：サポート窓口は、アプリの操作方法や手続き等に関する問い合わせ先です。個別の投資判断について助言を行うものではありません。</p>
+</div>
+
+<div class="benefit">
+<h3>公式の特典について</h3>
+<ul>
+<li>取引量に応じて、最大300万円のギフトマネーをプレゼント</li>
+<li>取引するたびにポイントが貯まる</li>
+</ul>
+<p class="f-note">※特典の付与には条件があり、金額は取引量に応じて変わります。誰でも同額を受け取れるものではありません。条件の詳細は公式サイトで確認してください。</p>
+</div>
+</section>
+
+<!-- リスク説明セクション -->
+<section aria-label="始める前に知っておきたいこと">
+<div class="sec-head"><h2>始める前に知っておきたいこと</h2></div>
+<p class="sec-intro">特徴だけでなく、リスクについても正しく理解したうえで検討してください。</p>
+
+<div class="risk" role="note" aria-label="リスクの詳細説明">
+<h2>TOSSYの取引に伴うリスク</h2>
+<ul>
+<li><strong>差金決済取引であり、元本保証はありません。</strong>TOSSYでは、株式・為替（FX）・暗号資産・株価指数・商品資源（金や原油）などの差金決済取引（CFD等）を提供しています。</li>
+<li><strong>損失が預けた資金以上になる可能性があります。</strong>価格変動やレバレッジの仕組みにより、相場が予想と反対に動いた場合、損失が発生します。場合によっては、預けた資金以上の損失が生じる可能性があります。</li>
+<li><strong>余裕資金の範囲で。</strong>生活費や、近い将来に使う予定のある資金では取引せず、失っても生活に支障のない余裕資金の範囲で行ってください。</li>
+<li><strong>仕組みを理解してから始めること。</strong>レバレッジやロスカット等の仕組みを理解しないまま本取引を始めることは避けてください。まずはデモ取引で操作と値動きを確認する方法もあります。</li>
+<li><strong>手数料・リスクの詳細は公式サイトで。</strong>取引条件、手数料、リスク等の詳細は、<a href="https://px.a8.net/svt/ejp?a8mat=4BEPQ7+GO79E+1WP2+1HL85U" target="_blank" rel="noopener sponsored">公式サイト（tossy.com）</a>の説明を確認してください。</li>
+</ul>
+</div>
+</section>
+
+<!-- 登録ステップ -->
+<section aria-label="アカウント登録の3ステップ">
+<div class="sec-head"><h2>アカウント登録は3ステップ</h2></div>
+<p class="sec-intro">本取引を始める場合のアカウント登録の流れです。</p>
+<div class="steps">
+<div class="step"><span class="no">1</span><div><h3>アプリをダウンロード</h3><p>TOSSYのアプリをスマートフォンにダウンロードします。</p></div></div>
+<div class="step"><span class="no">2</span><div><h3>お申込み〜本人確認</h3><p>申込み手続きを行い、本人確認を済ませます。</p></div></div>
+<div class="step"><span class="no">3</span><div><h3>審査後、アカウント登録完了</h3><p>審査が完了すると、アカウント登録が完了します。</p></div></div>
+</div>
+<p class="steps-note">※審査の結果により、アカウント登録ができない場合があります。</p>
+
+<div class="risk" role="note" aria-label="申込み前の確認事項">
+<h2>⚠ お申込みの前に</h2>
+<ul>
+<li>TOSSYは差金決済取引であり、<strong>元本保証はありません</strong>。価格変動やレバレッジにより、<strong>預けた資金以上の損失が生じる可能性</strong>があります。</li>
+<li>余裕資金の範囲で、仕組みを理解してから始めてください。手数料・リスクの詳細は公式サイトの説明を確認してください。</li>
+</ul>
+</div>
+
+<div class="cta-block">
+<a class="cta-btn" href="https://px.a8.net/svt/ejp?a8mat=4BEPQ7+GO79E+1WP2+1HL85U" target="_blank" rel="noopener sponsored">公式サイトで詳細を確認する<small>株式会社DMM.com証券「TOSSY」公式サイトへ移動します</small></a>
+<p class="cta-note">※リンク先はTOSSY公式サイトです。申込み手続きは公式サイト・アプリ内で行われます。</p>
+</div>
+</section>
+
+<!-- FAQ -->
+<section aria-label="よくある質問">
+<div class="sec-head"><h2>よくある質問</h2></div>
+<p class="sec-intro">タップすると回答が開きます。</p>
+
+<details class="faq-item">
+<summary>デモ取引だけでも使えますか？</summary>
+<div class="a"><p>TOSSYでは、デモ取引と本取引が同じアプリでできます。デモ取引は自分の資金を使わず、本取引と同様の操作感で練習できる仕組みです。まずデモで操作や値動きを確認してから、本取引をするかどうかを検討できます。なお、デモ取引の結果は本取引の成果とは関係ありません。</p></div>
+</details>
+
+<details class="faq-item">
+<summary>少額から始められますか？</summary>
+<div class="a"><p>銘柄や価格の条件によっては、140円〜の少額投資が可能です（140円〜は、トルコリラが1通貨3.5円以下の場合の例示です）。実際の必要資金は銘柄・価格・取引条件により異なります。また、少額であっても価格変動により損失が生じる場合がある点にはご注意ください。</p></div>
+</details>
+
+<details class="faq-item">
+<summary>手数料やリスクはどこで確認できますか？</summary>
+<div class="a"><p>取引にかかる手数料やリスク等の詳細は、<a href="https://px.a8.net/svt/ejp?a8mat=4BEPQ7+GO79E+1WP2+1HL85U" target="_blank" rel="noopener sponsored">TOSSY公式サイト</a>で案内されています。申込みの前に、公式サイトの手数料・リスクに関する説明を十分に確認してください。</p></div>
+</details>
+
+<details class="faq-item">
+<summary>審査に落ちることはありますか？</summary>
+<div class="a"><p>はい。アカウント登録には審査があり、審査の結果によりアカウント登録ができない場合があります。</p></div>
+</details>
+
+<details class="faq-item">
+<summary>分からないことがあるときの問い合わせ方法は？</summary>
+<div class="a"><p>LINEとメールで問い合わせができます。操作方法や手続きについて不明な点がある場合は、公式サイトで案内されている窓口からご相談ください。</p></div>
+</details>
+</section>
+
+<!-- 最終CTA -->
+<div class="cta-block" style="margin-top:44px;">
+<a class="cta-btn" href="https://px.a8.net/svt/ejp?a8mat=4BEPQ7+GO79E+1WP2+1HL85U" target="_blank" rel="noopener sponsored">TOSSY公式サイトを見る<small>株式会社DMM.com証券「TOSSY」公式サイトへ移動します</small></a>
+<p class="cta-note">※投資にはリスクがあります。申込みの前に、公式サイトで手数料・リスクの説明を十分に確認してください。</p>
+</div>
+
+<footer>
+<p class="co">広告主：株式会社DMM.com証券（投資アプリ「TOSSY」）</p>
+<p>このページはアフィリエイト広告（PR）です。掲載内容は作成時点の情報に基づきます。サービスの内容・条件・特典は変更される場合がありますので、最新の情報は公式サイトで確認してください。</p>
+<p>「FX取引高4年連続世界1位」は、ファイナンス・マグネイト社調べ（2022年〜2025年）に基づくDMM.com証券についての表記です。</p>
+<p>TOSSYが提供する差金決済取引には価格変動等のリスクがあり、元本保証はありません。場合によっては預けた資金以上の損失が生じる可能性があります。投資の判断は、ご自身の責任において行ってください。</p>
+</footer>
+</div>
+</body>
+</html>
