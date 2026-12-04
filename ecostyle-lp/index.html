@@ -1,0 +1,617 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:,">
+<title>箱に詰めて送るだけ！ブランド買取エコスタイル｜マンガでわかる宅配買取</title>
+<meta name="description" content="送料・手数料・返送料・キャンセル料すべて0円。取扱ブランド10,000以上、専門鑑定士が1点ずつ査定、最短当日振込・配送保険最大1,000万円。マンガでわかるブランド宅配買取「エコスタイル」。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@500;700;800&family=Zen+Maru+Gothic:wght@500;700;900&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{
+--paper:#FFFDF6;
+--paper2:#FFF6E0;
+--ink:#141414;
+--ink2:#2B2B2B;
+--red:#E6002D;
+--red-dark:#B80022;
+--yellow:#FFD91A;
+--yellow-soft:#FFF0A6;
+--teal:#0E9A8B;
+--teal-dark:#067A6E;
+--pink:#FFE3EC;
+--sky:#DFF4FF;
+--card:#FFFFFF;
+--muted:#5A5348;
+--line:#141414;
+--shadow:6px 6px 0 #141414;
+--shadow-sm:4px 4px 0 #141414;
+}
+@media (prefers-color-scheme: dark){
+:root{
+--paper:#171512;
+--paper2:#201C17;
+--card:#FFFDF6;
+--muted:#CFC6B8;
+--ink:#141414;
+}
+body{background:#171512!important;}
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"Noto Sans JP",system-ui,sans-serif;background:var(--paper);color:#1A1712;line-height:1.75;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 18px}
+.font-maru{font-family:"Zen Maru Gothic","M PLUS Rounded 1c",sans-serif}
+.font-round{font-family:"M PLUS Rounded 1c",sans-serif}
+
+/* PR BAR — ファーストビュー広告表示 */
+.pr-bar{position:sticky;top:0;z-index:50;background:#111;color:#fff;border-bottom:3px solid #111}
+.pr-bar-inner{max-width:1080px;margin:0 auto;padding:8px 16px;display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.pr-badge{background:var(--yellow);color:#111;font-weight:900;font-size:13px;letter-spacing:.08em;padding:3px 10px;border:2px solid #fff;border-radius:999px;white-space:nowrap}
+.pr-text{font-size:12.5px;line-height:1.5;font-weight:500}
+.pr-text b{color:var(--yellow)}
+
+/* HERO */
+.hero{position:relative;overflow:hidden;background:
+radial-gradient(circle, #F3C6D3 1.6px, transparent 1.7px) 0 0/22px 22px,
+linear-gradient(180deg,#FFF6E0 0%,#FFFDF6 78%);
+border-bottom:4px solid var(--line);padding:26px 0 34px}
+@media (prefers-color-scheme: dark){.hero{background:radial-gradient(circle, #4A3540 1.6px, transparent 1.7px) 0 0/22px 22px, linear-gradient(180deg,#2A2118,#1D1913)}}
+.hero-grid{display:grid;gap:22px}
+@media(min-width:860px){.hero-grid{grid-template-columns:1.02fr .98fr;align-items:center;gap:34px}}
+.hero-kicker{display:inline-flex;align-items:center;gap:8px;background:#111;color:#fff;font-weight:800;font-size:13px;padding:6px 12px;border-radius:999px;border:2px solid #111}
+.hero-kicker i{width:9px;height:9px;background:var(--yellow);border-radius:50%;display:inline-block}
+.hero h1{font-family:"Zen Maru Gothic",sans-serif;font-weight:900;font-size:clamp(32px,7.2vw,58px);line-height:1.12;letter-spacing:.01em;margin:16px 0 10px;color:#141414}
+@media (prefers-color-scheme: dark){.hero h1{color:#FFF6E0}}
+.hero h1 .hl{background:linear-gradient(transparent 62%, var(--yellow) 62%);padding:0.06em}
+.hero h1 .red{color:var(--red)}
+.hero-sub{font-size:16.5px;font-weight:600;line-height:1.8;margin:0 0 16px;color:#2B2418}
+@media (prefers-color-scheme: dark){.hero-sub{color:#EDE4D3}}
+.badges{display:flex;flex-wrap:wrap;gap:9px;margin:16px 0 20px}
+.badge{background:#fff;border:2.5px solid #111;border-radius:999px;padding:7px 12px;font-weight:900;font-size:13.5px;box-shadow:3px 3px 0 #111;display:inline-flex;gap:6px;align-items:center}
+.badge strong{color:var(--red);font-size:16px}
+.hero-imgwrap{position:relative}
+.hero-img{border:4px solid #111;border-radius:18px;box-shadow:var(--shadow);overflow:hidden;background:#fff;transform:rotate(1.2deg)}
+.hero-img img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/3.1}
+.bubble{position:absolute;background:#fff;border:3px solid #111;border-radius:18px;padding:10px 13px;font-family:"Zen Maru Gothic",sans-serif;font-weight:900;line-height:1.45;box-shadow:4px 4px 0 #111;max-width:230px;font-size:15px;color:#141414}
+.bubble:after{content:"";position:absolute;width:18px;height:18px;background:#fff;border-right:3px solid #111;border-bottom:3px solid #111;transform:rotate(45deg)}
+.bubble-1{top:-8px;left:-6px;transform:rotate(-3deg)}
+.bubble-1:after{bottom:-12px;left:34px}
+.bubble-2{bottom:-10px;right:-2px;transform:rotate(2deg);background:var(--yellow)}
+.bubble-2:after{background:var(--yellow);top:-12px;right:32px;transform:rotate(225deg)}
+.starburst{position:absolute;top:-18px;right:10px;width:104px;height:104px;background:var(--red);color:#fff;display:grid;place-items:center;text-align:center;font-family:"Zen Maru Gothic",sans-serif;font-weight:900;line-height:1.25;font-size:14px;clip-path:polygon(50% 0%,61% 12%,76% 6%,81% 20%,95% 20%,93% 35%,100% 44%,91% 54%,97% 67%,85% 72%,86% 87%,72% 85%,66% 98%,54% 89%,41% 97%,36% 84%,21% 88%,20% 73%,6% 70%,12% 56%,3% 45%,13% 36%,9% 21%,24% 21%,29% 7%,42% 13%);transform:rotate(10deg);z-index:2;padding:14px}
+.starburst span{font-size:20px}
+
+/* CTA */
+.cta{display:block;text-decoration:none;text-align:center;background:var(--red);color:#fff;border:3.5px solid #111;border-radius:16px;box-shadow:var(--shadow);padding:16px 18px 14px;font-family:"Zen Maru Gothic",sans-serif;transition:transform .15s, box-shadow .15s}
+.cta:hover{transform:translate(-2px,-2px);box-shadow:8px 8px 0 #111}
+.cta:active{transform:translate(3px,3px);box-shadow:2px 2px 0 #111}
+.cta-main{font-size:clamp(20px,4.6vw,26px);font-weight:900;line-height:1.3;display:block}
+.cta-sub{font-size:13px;font-weight:700;opacity:.95;display:block;margin-top:3px}
+.cta-note{font-size:12px;color:var(--muted);text-align:center;margin-top:10px;line-height:1.6}
+@media (prefers-color-scheme: dark){.cta-note{color:#CFC6B8}}
+
+/* SECTIONS */
+section{padding:52px 0}
+.sec-head{margin-bottom:26px}
+.sec-label{display:inline-block;background:#111;color:var(--yellow);font-weight:900;font-size:12.5px;letter-spacing:.12em;padding:5px 11px;border-radius:6px;transform:rotate(-1deg)}
+.sec-title{font-family:"Zen Maru Gothic",sans-serif;font-weight:900;font-size:clamp(26px,5.6vw,38px);line-height:1.25;margin:12px 0 8px;color:#17130E}
+@media (prefers-color-scheme: dark){.sec-title{color:#FFF6E0}}
+.sec-lead{font-size:15.5px;font-weight:500;color:#463F33;max-width:720px;margin:0}
+@media (prefers-color-scheme: dark){.sec-lead{color:#D8CEBE}}
+
+/* MANGA PANELS */
+.manga-bg{background:radial-gradient(circle,#E8DDD0 1.4px,transparent 1.5px) 0 0/20px 20px, #FFF9EC;border-top:4px solid #111;border-bottom:4px solid #111}
+@media (prefers-color-scheme: dark){.manga-bg{background:radial-gradient(circle,#3A332A 1.4px,transparent 1.5px) 0 0/20px 20px,#211D18}}
+.panels{display:grid;gap:20px}
+@media(min-width:760px){.panels{grid-template-columns:1fr 1fr}}
+.panel{background:#fff;border:3.5px solid #111;border-radius:14px;box-shadow:var(--shadow-sm);overflow:hidden;color:#141414;display:flex;flex-direction:column}
+.panel:nth-child(odd){transform:rotate(-.4deg)}
+.panel:nth-child(even){transform:rotate(.4deg)}
+.panel-num{display:flex;align-items:center;gap:10px;padding:12px 14px 10px;border-bottom:3px solid #111;background:var(--yellow-soft)}
+.panel-num b{width:36px;height:36px;flex:0 0 36px;background:#111;color:var(--yellow);border-radius:50%;display:grid;place-items:center;font-family:"Zen Maru Gothic",sans-serif;font-size:18px}
+.panel-num h3{margin:0;font-family:"Zen Maru Gothic",sans-serif;font-size:18px;line-height:1.35}
+.panel img{width:100%;aspect-ratio:16/10.5;object-fit:cover;border-bottom:3px solid #111}
+.panel-body{padding:14px 16px 16px}
+.panel-body p{margin:0;font-size:14.5px;line-height:1.8}
+.panel-body .line{margin-top:10px;background:#FFF6E0;border:2px dashed #111;border-radius:10px;padding:9px 11px;font-weight:800;font-size:14px;line-height:1.55}
+.panel-wide{grid-column:1/-1}
+@media(min-width:760px){.panel-wide{flex-direction:row}.panel-wide img{width:52%;aspect-ratio:auto;border-bottom:none;border-right:3px solid #111}.panel-wide .panel-body{display:flex;flex-direction:column;justify-content:center}}
+
+/* POINT CARDS */
+.points{display:grid;gap:16px}
+@media(min-width:760px){.points{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1020px){.points{grid-template-columns:repeat(3,1fr)}.points .point:first-child{grid-column:span 1}}
+.point{background:#fff;border:3px solid #111;border-radius:14px;box-shadow:var(--shadow-sm);padding:20px;color:#141414}
+.point-icon{width:52px;height:52px;border:3px solid #111;border-radius:12px;display:grid;place-items:center;font-size:26px;font-weight:900;font-family:"Zen Maru Gothic",sans-serif;margin-bottom:12px}
+.point h3{margin:0 0 7px;font-family:"Zen Maru Gothic",sans-serif;font-size:19px;line-height:1.4}
+.point p{margin:0;font-size:14px;line-height:1.8;color:#3A342A}
+.point .big{font-size:24px;color:var(--red)}
+
+/* COMPARE */
+.compare{display:grid;gap:16px}
+@media(min-width:820px){.compare{grid-template-columns:1fr 1fr}}
+.vs-card{border:3.5px solid #111;border-radius:16px;padding:22px;background:#fff;color:#141414;box-shadow:var(--shadow-sm)}
+.vs-card.bad{background:#F1EFEA}
+.vs-card.good{background:#FFFDF2;box-shadow:6px 6px 0 var(--teal-dark)}
+.vs-card h3{margin:0 0 14px;font-family:"Zen Maru Gothic",sans-serif;font-size:20px;display:flex;justify-content:space-between;align-items:center;gap:10px}
+.vs-tag{font-size:12px;background:#111;color:#fff;padding:4px 9px;border-radius:999px;white-space:nowrap}
+.vs-card.good .vs-tag{background:var(--teal-dark)}
+.vs-list{list-style:none;margin:0;padding:0;display:grid;gap:10px;font-size:14.5px;font-weight:600}
+.vs-list li{display:flex;gap:9px;align-items:flex-start;line-height:1.6}
+.mark{flex:0 0 24px;width:24px;height:24px;border-radius:50%;display:grid;place-items:center;font-size:13px;font-weight:900;border:2px solid #111;margin-top:1px}
+.mark.x{background:#E9E4DC;color:#6B6257}
+.mark.o{background:var(--yellow);color:#111}
+
+/* CHECKER */
+.checker{background:#111;border-radius:18px;padding:24px 20px;color:#fff;border:3.5px solid #111;box-shadow:8px 8px 0 rgba(20,20,20,.18)}
+@media (prefers-color-scheme: dark){.checker{box-shadow:8px 8px 0 #000}}
+.checker h3{font-family:"Zen Maru Gothic",sans-serif;margin:0 0 6px;font-size:22px;line-height:1.4}
+.checker p{margin:0 0 16px;font-size:14px;color:#E8E2D6}
+.chips{display:flex;flex-wrap:wrap;gap:9px}
+.chip{appearance:none;border:2.5px solid #fff;background:transparent;color:#fff;border-radius:999px;padding:9px 14px;font-weight:800;font-size:14px;cursor:pointer;font-family:inherit;transition:all .15s}
+.chip[aria-pressed="true"]{background:var(--yellow);color:#111;border-color:var(--yellow)}
+.checker-result{margin-top:18px;background:#fff;color:#141414;border-radius:12px;padding:14px 16px;font-weight:700;font-size:15px;line-height:1.7;border:3px solid var(--yellow)}
+.checker-result strong{color:var(--red)}
+
+/* STEPS */
+.steps{display:grid;gap:16px;counter-reset:step}
+@media(min-width:820px){.steps{grid-template-columns:repeat(3,1fr)}}
+.step{background:#fff;border:3px solid #111;border-radius:14px;padding:20px;box-shadow:var(--shadow-sm);color:#141414;position:relative}
+.step-num{font-family:"Zen Maru Gothic",sans-serif;font-weight:900;font-size:13px;letter-spacing:.1em;color:var(--teal-dark)}
+.step h3{margin:6px 0 8px;font-family:"Zen Maru Gothic",sans-serif;font-size:20px}
+.step p{margin:0;font-size:14px;line-height:1.8;color:#3A342A}
+.step-arrow{display:none}
+@media(min-width:820px){.step-arrow{display:block;position:absolute;right:-18px;top:50%;transform:translateY(-50%);font-size:22px;font-weight:900;z-index:2}}
+
+/* BRANDS */
+.brand-cloud{display:flex;flex-wrap:wrap;gap:9px}
+.brand{background:#fff;border:2.5px solid #111;border-radius:999px;padding:8px 15px;font-weight:900;font-size:14.5px;box-shadow:2.5px 2.5px 0 #111;color:#141414}
+.brand.hot{background:var(--pink)}
+.brand-note{margin-top:14px;font-size:13.5px;color:#574E40;font-weight:600}
+@media (prefers-color-scheme: dark){.brand-note{color:#D8CEBE}}
+
+/* WHO */
+.who-list{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+@media(min-width:760px){.who-list{grid-template-columns:1fr 1fr}}
+.who-list li{background:#fff;border:3px solid #111;border-radius:12px;padding:15px 16px;display:flex;gap:12px;align-items:flex-start;font-weight:700;font-size:15px;line-height:1.65;box-shadow:3px 3px 0 #111;color:#141414}
+.who-check{flex:0 0 28px;width:28px;height:28px;background:var(--teal);color:#fff;border:2.5px solid #111;border-radius:8px;display:grid;place-items:center;font-weight:900}
+
+/* FAQ */
+.faq{display:grid;gap:12px}
+details.faq-item{background:#fff;border:3px solid #111;border-radius:12px;box-shadow:3px 3px 0 #111;color:#141414;overflow:hidden}
+details.faq-item summary{cursor:pointer;list-style:none;padding:16px 18px;font-family:"Zen Maru Gothic",sans-serif;font-weight:900;font-size:16.5px;display:flex;justify-content:space-between;gap:12px;align-items:center}
+details.faq-item summary::-webkit-details-marker{display:none}
+details.faq-item summary span:last-child{flex:0 0 auto;width:28px;height:28px;border:2.5px solid #111;border-radius:50%;display:grid;place-items:center;background:var(--yellow);font-size:18px;line-height:1}
+details.faq-item .faq-a{padding:0 18px 18px;font-size:14.5px;line-height:1.85;color:#37312A;border-top:2px dashed #D8D0BE}
+details.faq-item .faq-a p{margin:12px 0 0}
+
+/* FINAL CTA */
+.final{background:#111;color:#fff;border-top:4px solid #111;border-bottom:4px solid #111;position:relative;overflow:hidden}
+.final:before{content:"";position:absolute;inset:0;background:radial-gradient(circle,rgba(255,217,26,.28) 1.6px,transparent 1.7px) 0 0/22px 22px;pointer-events:none}
+.final-inner{position:relative;display:grid;gap:22px;align-items:center}
+@media(min-width:860px){.final-inner{grid-template-columns:1fr .9fr}}
+.final h2{font-family:"Zen Maru Gothic",sans-serif;font-size:clamp(26px,5.4vw,40px);line-height:1.3;margin:0 0 12px}
+.final h2 em{font-style:normal;color:var(--yellow)}
+.final p{margin:0 0 20px;color:#EDE8DC;font-size:15.5px;line-height:1.85}
+.final img{border:3.5px solid #fff;border-radius:16px;transform:rotate(-1.2deg);width:100%;aspect-ratio:4/3.4;object-fit:cover}
+.final .cta{box-shadow:6px 6px 0 var(--yellow)}
+.final .cta:hover{box-shadow:8px 8px 0 var(--yellow)}
+
+/* FOOTER */
+footer{padding:34px 0 110px;background:var(--paper2);border-top:3px solid #111}
+@media (prefers-color-scheme: dark){footer{background:#171512}}
+.foot-grid{display:grid;gap:22px}
+@media(min-width:760px){.foot-grid{grid-template-columns:1fr 1fr}}
+.foot-box{background:#fff;border:2.5px solid #111;border-radius:12px;padding:18px;color:#141414}
+.foot-box h3{margin:0 0 10px;font-size:15px;font-family:"Zen Maru Gothic",sans-serif}
+.foot-box p,.foot-box li{font-size:12.5px;line-height:1.8;color:#4A4438}
+.foot-box ul{margin:0;padding-left:18px}
+.smallprint{font-size:11.5px;line-height:1.8;color:#6B6257;margin-top:20px}
+@media (prefers-color-scheme: dark){.smallprint{color:#A99E8C}}
+
+/* FLOATING CTA */
+.float-cta{position:fixed;left:12px;right:12px;bottom:12px;z-index:60;display:block;text-decoration:none;background:var(--red);color:#fff;border:3px solid #111;border-radius:999px;box-shadow:4px 4px 0 #111;padding:13px 16px;text-align:center;font-family:"Zen Maru Gothic",sans-serif;font-weight:900;font-size:16.5px}
+.float-cta small{display:block;font-size:11px;font-weight:700;opacity:.95}
+@media(min-width:860px){.float-cta{left:auto;right:22px;width:360px}}
+@media (prefers-reduced-motion: reduce){*{scroll-behavior:auto!important;transition:none!important}}
+.reveal{opacity:1}
+</style>
+</head>
+<body>
+
+<!-- ============ PR / 広告表示（ファーストビュー） ============ -->
+<div class="pr-bar" role="note" aria-label="広告表示">
+<div class="pr-bar-inner">
+<span class="pr-badge">PR ・ 広告</span>
+<span class="pr-text">本ページはアフィリエイト広告を含みます。リンク先の申込みにより運営者に報酬が発生する場合があります。 <b>サービス自体の利用料はすべて無料です。</b></span>
+</div>
+</div>
+
+<!-- ============ HERO ============ -->
+<header class="hero">
+<div class="wrap hero-grid">
+<div>
+<span class="hero-kicker"><i></i> マンガでわかる宅配買取</span>
+<h1>眠っている<br>ブランド品、<br><span class="hl">箱に詰めて</span><br><span class="red">送るだけ。</span></h1>
+<p class="hero-sub">クローゼットに眠ったままのバッグや服、フリマに出すのは面倒…。そんなときは宅配買取「エコスタイル」。自宅から送るだけで、専門鑑定士が1点ずつ査定します。</p>
+<div class="badges" aria-label="サービスの特徴">
+<span class="badge">送料 <strong>0円</strong></span>
+<span class="badge">手数料 <strong>0円</strong></span>
+<span class="badge">返送料 <strong>0円</strong></span>
+<span class="badge">キャンセル料 <strong>0円</strong></span>
+<span class="badge">取扱ブランド <strong>10,000以上</strong></span>
+<span class="badge">最短 <strong>当日振込</strong></span>
+</div>
+<a class="cta" href="https://px.a8.net/svt/ejp?a8mat=4BIHVT+44UFK2+5YEC+5YJRM" target="_blank" rel="sponsored nofollow noopener">
+<span class="cta-main">無料査定を申し込む →</span>
+<span class="cta-sub">エコスタイル公式申込みページへ（広告）</span>
+</a>
+<p class="cta-note">※ 査定額に納得できなければキャンセルOK・返送料も0円です。<br>※ 18歳未満の方、コピー品・買取対象外商品はお申込みいただけません。</p>
+</div>
+<div class="hero-imgwrap">
+<div class="starburst"><div>費用は<br><span>すべて<br>0円！</span></div></div>
+<div class="hero-img">
+<img src="assets/hero.webp" alt="クローゼットのブランドバッグや服を前に、段ボール箱を持って驚くマンガ風の女性">
+</div>
+<div class="bubble bubble-1">こんなに眠ってたなんて…！</div>
+<div class="bubble bubble-2">売るなら、送るだけがいい！</div>
+</div>
+</div>
+</header>
+
+<main>
+
+<!-- ============ MANGA STORY ============ -->
+<section class="manga-bg" id="story" aria-labelledby="story-title">
+<div class="wrap">
+<div class="sec-head">
+<span class="sec-label">MANGA STORY</span>
+<h2 class="sec-title" id="story-title">第1話「クローゼット、もう限界！」</h2>
+<p class="sec-lead">主人公・ミサキ（32歳）の実体験マンガ風ストーリー。フリマアプリの出品・値下げ交渉・発送に疲れた彼女が選んだのは、“詰めて送るだけ”でした。※ 物語はサービスの利用イメージです。</p>
+</div>
+
+<div class="panels">
+<article class="panel">
+<div class="panel-num"><b>1</b><h3>悩み：増え続けるバッグと服</h3></div>
+<img src="assets/hero.webp" alt="ブランド品でいっぱいのクローゼットに困る女性のマンガイラスト">
+<div class="panel-body">
+<p>衣替えのたびに思う。「去年も着なかったな…」。でもフリマアプリは、写真撮影・説明文・値下げ交渉・梱包・発送…1点ずつがとにかく大変。</p>
+<div class="line">「まとめて手放したいのに、時間がない〜！」</div>
+</div>
+</article>
+
+<article class="panel">
+<div class="panel-num"><b>2</b><h3>発見：箱に詰めて送るだけ</h3></div>
+<img src="assets/packing.webp" alt="自宅でブランドバッグや服を段ボールに詰める女性のマンガイラスト">
+<div class="panel-body">
+<p>WEBで申し込んだら、あとは手放したい品を箱に詰めて送るだけ。引越しや衣替えで大量に出てきた服やバッグも、まとめて送れます。</p>
+<div class="line">「出品作業ゼロ。これなら私にもできる！」</div>
+</div>
+</article>
+
+<article class="panel">
+<div class="panel-num"><b>3</b><h3>査定：プロが1点ずつ丁寧に</h3></div>
+<img src="assets/appraisal.webp" alt="白手袋でブランドバッグを丁寧に鑑定する専門鑑定士のマンガイラスト">
+<div class="panel-body">
+<p>アパレル業界経験者の専門鑑定士が、1点ずつ丁寧に査定。ルイヴィトン・シャネル・エルメスなど高級ブランドにも対応し、配送中は最大1,000万円の保険が付帯します。</p>
+<div class="line">「大事にしてきた品だから、ちゃんと見てもらえるのが安心」</div>
+</div>
+</article>
+
+<article class="panel">
+<div class="panel-num"><b>4</b><h3>結果：部屋も気持ちもスッキリ</h3></div>
+<img src="assets/happy.webp" alt="すっきりしたクローゼットの前でスマホを見て喜ぶ女性のマンガイラスト">
+<div class="panel-body">
+<p>査定結果を確認して、納得すれば買取成立。最短当日振込に対応しています。金額に納得できなければ、キャンセル料・返送料0円で返してもらえます。</p>
+<div class="line">「送っただけなのに、クローゼットが生き返った！」</div>
+</div>
+</article>
+</div>
+
+<p style="font-size:12.5px;color:#6B6257;margin:16px 2px 0;line-height:1.7">※ 査定額は品物の状態・ブランド・相場等により異なり、金額を保証するものではありません。買取額が0円となる場合や、買取できない品物もあります。</p>
+
+<div style="margin-top:22px">
+<a class="cta" href="https://px.a8.net/svt/ejp?a8mat=4BIHVT+44UFK2+5YEC+5YJRM" target="_blank" rel="sponsored nofollow noopener">
+<span class="cta-main">ミサキと同じように、まずは無料査定 →</span>
+<span class="cta-sub">申込みはWEBで完結 ・ 費用負担は一切なし（広告）</span>
+</a>
+</div>
+</div>
+</section>
+
+<!-- ============ POINTS ============ -->
+<section id="points" aria-labelledby="points-title">
+<div class="wrap">
+<div class="sec-head">
+<span class="sec-label">WHY ECO STYLE</span>
+<h2 class="sec-title" id="points-title">選ばれる6つの理由</h2>
+<p class="sec-lead">「エコスタイル」は株式会社スタンディングポイントが運営する宅配買取サービスです。</p>
+</div>
+<div class="points">
+<div class="point">
+<div class="point-icon" style="background:var(--yellow)">¥0</div>
+<h3>費用は<span class="big">すべて0円</span></h3>
+<p>送料・手数料・返送料・キャンセル料がすべて0円。お客様の費用負担は一切ありません。査定だけでも気軽に試せます。</p>
+</div>
+<div class="point">
+<div class="point-icon" style="background:var(--pink)">鑑</div>
+<h3>専門鑑定士が1点ずつ査定</h3>
+<p>アパレル業界経験者の専門鑑定士が、ブランド品の価値を1点ずつ丁寧に評価。まとめて送っても、1点ごとにしっかり見てもらえます。</p>
+</div>
+<div class="point">
+<div class="point-icon" style="background:var(--sky)">万</div>
+<h3>取扱ブランド<span class="big">10,000以上</span></h3>
+<p>ルイヴィトン・シャネル・エルメスをはじめ、高級ブランドから人気ブランドまで幅広く対応しています。</p>
+</div>
+<div class="point">
+<div class="point-icon" style="background:#D9F5EC">速</div>
+<h3>最短<span class="big">当日振込</span></h3>
+<p>買取成立後は最短当日振込に対応。売却後すぐに現金化したいときにも便利です。</p>
+</div>
+<div class="point">
+<div class="point-icon" style="background:#FFE8C9">保</div>
+<h3>配送保険 最大<span class="big">1,000万円</span></h3>
+<p>配送中の万が一に備えて、最大1,000万円の配送保険が付帯。高額なブランド品も安心して送れます。</p>
+</div>
+<div class="point">
+<div class="point-icon" style="background:#111;color:var(--yellow)">箱</div>
+<h3>自宅で完結、店舗に行かない</h3>
+<p>申込みから発送まで自宅で完結。重い荷物を持って店舗へ行く必要も、対面で交渉する必要もありません。</p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- ============ COMPARE ============ -->
+<section style="padding-top:6px" aria-labelledby="compare-title">
+<div class="wrap">
+<div class="sec-head">
+<span class="sec-label">COMPARE</span>
+<h2 class="sec-title" id="compare-title">フリマアプリと、ここが違う</h2>
+</div>
+<div class="compare">
+<div class="vs-card bad">
+<h3>フリマアプリで1点ずつ売る <span class="vs-tag">手間が多い</span></h3>
+<ul class="vs-list">
+<li><span class="mark x">×</span> 写真撮影・説明文・価格設定を1点ずつ行う</li>
+<li><span class="mark x">×</span> 値下げ交渉や質問対応に追われる</li>
+<li><span class="mark x">×</span> 売れるまでクローゼットが片付かない</li>
+<li><span class="mark x">×</span> 梱包・発送を購入者ごとに繰り返す</li>
+<li><span class="mark x">×</span> 高級ブランドの適正価格が自分では分かりにくい</li>
+</ul>
+</div>
+<div class="vs-card good">
+<h3>エコスタイルの宅配買取 <span class="vs-tag">送るだけ</span></h3>
+<ul class="vs-list">
+<li><span class="mark o">○</span> 箱に詰めて送るだけ、出品作業なし</li>
+<li><span class="mark o">○</span> 交渉なし。査定結果を見て決めるだけ</li>
+<li><span class="mark o">○</span> 大量の服・バッグもまとめて一気に手放せる</li>
+<li><span class="mark o">○</span> 送料・返送料・キャンセル料すべて0円</li>
+<li><span class="mark o">○</span> 専門鑑定士が1点ずつ査定、最短当日振込</li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+
+<!-- ============ CHECKER + BRANDS ============ -->
+<section style="padding-top:6px" aria-labelledby="checker-title">
+<div class="wrap">
+<div class="sec-head">
+<span class="sec-label">CHECK</span>
+<h2 class="sec-title" id="checker-title">あなたの家にも、ありませんか？</h2>
+<p class="sec-lead">当てはまるものをタップしてみてください。1つでもあれば、まとめて査定に出す候補になります。</p>
+</div>
+
+<div class="checker" aria-live="polite">
+<h3>眠っているアイテム・チェック</h3>
+<p>タップで選択できます（このチェックは目安です。実際の買取可否は査定で決まります）。</p>
+<div class="chips" id="chips">
+<button type="button" class="chip" aria-pressed="false">使っていないバッグ</button>
+<button type="button" class="chip" aria-pressed="false">1年以上着ていない服</button>
+<button type="button" class="chip" aria-pressed="false">ブランドの財布・小物</button>
+<button type="button" class="chip" aria-pressed="false">時計・アクセサリー</button>
+<button type="button" class="chip" aria-pressed="false">引越しで出た大量の服</button>
+<button type="button" class="chip" aria-pressed="false">靴・スニーカー</button>
+</div>
+<div class="checker-result" id="checkerResult">まだ選択されていません。気になるものをタップしてみてください。</div>
+</div>
+
+<div style="margin-top:30px">
+<h3 class="font-maru" style="font-size:20px;margin:0 0 14px;color:inherit">取扱ブランドの一例（10,000ブランド以上）</h3>
+<div class="brand-cloud">
+<span class="brand hot">ルイ・ヴィトン</span>
+<span class="brand hot">シャネル</span>
+<span class="brand hot">エルメス</span>
+<span class="brand">グッチ</span>
+<span class="brand">プラダ</span>
+<span class="brand">ディオール</span>
+<span class="brand">セリーヌ</span>
+<span class="brand">バレンシアガ</span>
+<span class="brand">サンローラン</span>
+<span class="brand">フェンディ</span>
+<span class="brand">ロエベ</span>
+<span class="brand">ボッテガ・ヴェネタ</span>
+<span class="brand">コーチ</span>
+<span class="brand">バーバリー</span>
+<span class="brand">カルティエ</span>
+<span class="brand">ティファニー</span>
+<span class="brand">ロレックス</span>
+<span class="brand">オメガ</span>
+</div>
+<p class="brand-note">※ 上記は一例です。ブランド・品物の状態によっては買取できない場合があります。コピー品は買取対象外です。詳しくは申込み先の公式ページでご確認ください。</p>
+</div>
+</div>
+</section>
+
+<!-- ============ STEPS + WHO ============ -->
+<section class="manga-bg" aria-labelledby="steps-title">
+<div class="wrap">
+<div class="sec-head">
+<span class="sec-label">HOW TO</span>
+<h2 class="sec-title" id="steps-title">利用はかんたん3ステップ</h2>
+</div>
+<div class="steps">
+<div class="step">
+<div class="step-num">STEP 01</div>
+<h3>WEBで申し込む</h3>
+<p>公式ページから宅配買取を申し込みます。スマホでも完結します。</p>
+<span class="step-arrow" aria-hidden="true">→</span>
+</div>
+<div class="step">
+<div class="step-num">STEP 02</div>
+<h3>箱に詰めて送る</h3>
+<p>売りたい服・バッグ・小物を箱に詰めて送るだけ。送料は0円です。</p>
+<span class="step-arrow" aria-hidden="true">→</span>
+</div>
+<div class="step">
+<div class="step-num">STEP 03</div>
+<h3>査定結果を確認 → 振込</h3>
+<p>専門鑑定士の査定結果を確認。納得すれば買取成立で最短当日振込、納得できなければ無料で返送してもらえます。</p>
+</div>
+</div>
+
+<h3 class="font-maru" style="font-size:22px;margin:36px 0 16px">こんな方におすすめ</h3>
+<ul class="who-list">
+<li><span class="who-check">✓</span> 引越しや衣替えで、大量の洋服・ブランド品をまとめて処分したい</li>
+<li><span class="who-check">✓</span> フリマアプリの梱包や値下げ交渉が面倒で、手軽に売りたい</li>
+<li><span class="who-check">✓</span> ルイ・ヴィトンやシャネルなど高級ブランドを適正に評価してほしい</li>
+<li><span class="who-check">✓</span> まずは査定だけ試して、金額を見てから決めたい</li>
+</ul>
+</div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section aria-labelledby="faq-title">
+<div class="wrap">
+<div class="sec-head">
+<span class="sec-label">FAQ</span>
+<h2 class="sec-title" id="faq-title">よくある質問</h2>
+</div>
+<div class="faq">
+<details class="faq-item">
+<summary>本当に費用はかかりませんか？<span aria-hidden="true">＋</span></summary>
+<div class="faq-a"><p>送料・手数料・返送料・キャンセル料がすべて0円と案内されています。査定額に納得できずキャンセルした場合の返送料も0円です。最新条件は申込み先の公式ページでご確認ください。</p></div>
+</details>
+<details class="faq-item">
+<summary>査定額に納得できなかったら？<span aria-hidden="true">＋</span></summary>
+<div class="faq-a"><p>キャンセルできます。その際のキャンセル料・返送料は0円です。品物は返送されます。</p></div>
+</details>
+<details class="faq-item">
+<summary>どんなブランドが対象ですか？<span aria-hidden="true">＋</span></summary>
+<div class="faq-a"><p>取扱ブランド数は10,000以上で、ルイ・ヴィトン・シャネル・エルメスなどの高級ブランドにも対応しています。ただし、状態や品物によっては買取できない場合があります。コピー品は対象外です。</p></div>
+</details>
+<details class="faq-item">
+<summary>振込はいつですか？<span aria-hidden="true">＋</span></summary>
+<div class="faq-a"><p>最短当日振込に対応しています。実際の振込タイミングは査定完了・買取成立のタイミングや金融機関の状況により異なります。</p></div>
+</details>
+<details class="faq-item">
+<summary>送る途中で壊れたり紛失したら？<span aria-hidden="true">＋</span></summary>
+<div class="faq-a"><p>配送中の万が一に備え、最大1,000万円の配送保険が付帯しています。補償の詳細条件は公式ページでご確認ください。</p></div>
+</details>
+<details class="faq-item">
+<summary>誰でも申し込めますか？<span aria-hidden="true">＋</span></summary>
+<div class="faq-a"><p>18歳未満の方、海外在住・海外からのお申込みは対象外です。また、広告主（エコスタイル）を初めて利用する方が対象のキャンペーン条件が適用される場合があります。</p></div>
+</details>
+</div>
+</div>
+</section>
+
+<!-- ============ FINAL CTA ============ -->
+<section class="final" aria-labelledby="final-title">
+<div class="wrap final-inner">
+<div>
+<h2 id="final-title">まずは査定だけでもOK。<br><em>費用はすべて0円</em>です。</h2>
+<p>クローゼットの中で眠っている品が、次の誰かの「お気に入り」になるかもしれません。送る前に金額が決まるわけではないからこそ、まずは無料査定で“今の価値”を知ることから始めてみてください。</p>
+<a class="cta" href="https://px.a8.net/svt/ejp?a8mat=4BIHVT+44UFK2+5YEC+5YJRM" target="_blank" rel="sponsored nofollow noopener">
+<span class="cta-main">エコスタイルで無料査定する →</span>
+<span class="cta-sub">箱に詰めて送るだけ ・ 最短当日振込対応（広告）</span>
+</a>
+<p style="font-size:12px;color:#BDB4A3;margin-top:12px">リンク先はエコスタイル公式の申込みページです。キャンペーン詳細は<a href="https://px.a8.net/svt/ejp?a8mat=4BIHVT+44UFK2+5YEC+5YJRM" target="_blank" rel="sponsored nofollow noopener" style="color:#FFD91A;text-decoration:underline">公式サイト</a>でもご確認いただけます。</p>
+</div>
+<div>
+<img src="assets/happy.webp" alt="査定結果に喜び、すっきりした部屋で笑顔の女性のマンガイラスト">
+</div>
+</div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer>
+<div class="wrap">
+<div class="foot-grid">
+<div class="foot-box">
+<h3>サービス・広告主について</h3>
+<p>
+サービス名：エコスタイル（宅配買取）<br>
+運営会社：株式会社スタンディングポイント<br>
+カテゴリ：リサイクル／ブランド買取<br>
+公式サイト：<a href="https://px.a8.net/svt/ejp?a8mat=4BIHVT+44UFK2+5YEC+5YJRM" target="_blank" rel="sponsored nofollow noopener" style="text-decoration:underline">style-eco.com</a>
+</p>
+<p>本ページはアフィリエイト広告を含みます。「無料査定」ボタンはエコスタイル公式の申込みページへリンクしています。リンク先で申込みが行われると、本ページ運営者に広告報酬が発生する場合があります。サービスの提供・査定・買取はすべて広告主が行います。</p>
+</div>
+<div class="foot-box">
+<h3>ご利用前の注意事項</h3>
+<ul>
+<li>査定額は品物のブランド・状態・市場相場等により決まります。金額の保証はありません。</li>
+<li>買取額が0円になる場合、買取できない品物（対象外商品・コピー品等）があります。</li>
+<li>18歳未満の方、海外からのお申込みは対象外です。</li>
+<li>送料・手数料等の条件は変更される場合があります。申込み前に公式ページの最新情報をご確認ください。</li>
+<li>マンガのストーリーは利用イメージであり、特定の買取金額や成果を示すものではありません。</li>
+</ul>
+</div>
+</div>
+<p class="smallprint">本ページはアフィリエイトプログラムを利用した広告コンテンツです。掲載情報は作成時点の広告主提供資料に基づきます。正確な条件・最新の取扱ブランド・買取可否は、リンク先のエコスタイル公式ページで必ずご確認ください。本ページはショート動画等のSNS投稿から訪れた方向けの紹介ページとして作成されています。</p>
+</div>
+</footer>
+
+<!-- FLOATING CTA -->
+<a class="float-cta" href="https://px.a8.net/svt/ejp?a8mat=4BIHVT+44UFK2+5YEC+5YJRM" target="_blank" rel="sponsored nofollow noopener">
+無料査定はこちら（広告）
+<small>送料・返送料・キャンセル料 すべて0円</small>
+</a>
+
+<script>
+(function(){
+var chips = Array.prototype.slice.call(document.querySelectorAll('#chips .chip'));
+var result = document.getElementById('checkerResult');
+function update(){
+var selected = chips.filter(function(c){ return c.getAttribute('aria-pressed')==='true';});
+var n = selected.length;
+if(n===0){
+result.innerHTML = 'まだ選択されていません。気になるものをタップしてみてください。';
+return;
+}
+if(n===1){
+result.innerHTML = '<strong>1種類</strong> 見つかりました。1点からでも査定に出せますが、どうせ送るなら他の眠っている品も一緒に箱へ入れるのがおすすめです。';
+return;
+}
+result.innerHTML = '<strong>'+ n +'種類</strong> も見つかりました！ まとめて1箱で送れば、出品作業なしで一気に査定してもらえます。まずは無料査定で今の価値を知ってみてください。';
+}
+chips.forEach(function(chip){
+chip.addEventListener('click', function(){
+var pressed = chip.getAttribute('aria-pressed')==='true';
+chip.setAttribute('aria-pressed', pressed? 'false': 'true');
+update();
+});
+});
+
+// FAQ icon toggle + / −
+var items = document.querySelectorAll('details.faq-item');
+items.forEach(function(d){
+d.addEventListener('toggle', function(){
+var icon = d.querySelector('summary span:last-child');
+if(icon) icon.textContent = d.open? '−': '＋';
+});
+});
+})();
+</script>
+</body>
+</html>
