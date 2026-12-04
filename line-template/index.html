@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>AIで一人で作る 動画制作テンプレ集（あさぎり版）</title>
+<style>
+body{margin:0;background:#f7f6f2;color:#222;font-family:-apple-system,"Hiragino Sans","Noto Sans JP",sans-serif;line-height:1.8}
+main{max-width:720px;margin:0 auto;padding:28px 18px 60px}
+h1{font-size:1.5rem;line-height:1.4}h2{font-size:1.2rem;margin-top:2.2em;border-left:5px solid #06c755;padding-left:10px}h3{font-size:1.05rem;margin-top:1.6em}
+pre{position:relative;background:#1f2328;color:#f0f0f0;padding:14px;border-radius:8px;white-space:pre-wrap;word-break:break-word;font-size:.88rem}
+pre button{position:absolute;top:6px;right:6px;background:#06c755;color:#fff;border:0;border-radius:6px;padding:4px 10px;font-size:.8rem;cursor:pointer}
+table{border-collapse:collapse;width:100%;font-size:.9rem;margin:1em 0}th,td{border:1px solid #ccc;padding:6px 8px;text-align:left;vertical-align:top}th{background:#eee}
+.flow{background:#fff;border:1px solid #ddd;border-radius:8px;padding:12px 12px 12px 34px}
+li[data-checked]{list-style:none;margin-left:-1.2em}li p{margin:.2em 0}
+hr{border:0;border-top:1px solid #ccc;margin:2em 0}
+</style></head><body><main>
+<h1 id="aiで一人で作る-動画制作テンプレ集あさぎり版">AIで一人で作る 動画制作テンプレ集（あさぎり版）</h1>
+<p>2026-12-04 · あさぎり</p>
+<h2 id="はじめに">はじめに</h2>
+<p>これは、私（あさぎり）が個人開発の合間に、ショートドラマや10〜20分の長尺マンガ動画を一人で作っているときの「型」をまとめたテンプレ集です。絵も声もBGMも AI で作り、ここにある指示文をほぼそのまま使っています。</p>
+<ul><li><p><strong>こんな人向け</strong>：AI で動画を作ってみたいけれど、何から決めればいいか分からない人。続けて出したいのに、毎回ゼロから考えて止まってしまう人。</p></li><li><p><strong>入っているもの</strong>：作る順番、台本・絵・声・BGM の指示文、サムネと投稿文の型、私が実際にやらかした失敗のチェックリスト。</p></li><li><p><strong>使い方</strong>：【　】の中を自分の作品に置き換えて、AI にそのまま貼ってください。全部やる必要はありません。まずはショート1本を、この順番で作ってみるのがおすすめです。</p></li></ul>
+<p>AI の画面や機能は変わることがあります。ここに書いてあるのは、2026年12月時点の私のやり方です。再生数や収益を約束するものではありません。</p>
+<h2 id="全体の流れ">全体の流れ</h2>
+<p>迷う時間をなくすコツは、台本の段階で「何を描くか・誰が何を言うか」まで全部決めてしまうことです。台本さえあれば、絵・声・BGM は待ち時間に並べて進められます。</p>
+<ol class="flow"><li>台本を書く</li><li>人物の設定を作る</li><li>基準画像を作る</li><li>場面の絵を作る</li><li>声を録る</li><li>BGMを作る</li><li>編集でつなぐ</li><li>サムネを作る</li><li>投稿文を書いて予約する</li></ol>
+<p>サムネイルは新しく描かず、本編の絵に文字を乗せて作ります。</p>
+<h2 id="台本テンプレ">台本テンプレ</h2>
+<p>伸びる回は「緊張と緩和」でできています。平和なだけの回、説明だけの回、主人公が受け身で終わる回は見られません。</p>
+<h3 id="ショート60秒の型">ショート（60秒）の型</h3>
+<table><thead><tr><th>秒</th><th>やること</th><th>例</th></tr></thead><tbody><tr><td>0〜1.5</td><td>一番つらい瞬間を最初に見せる</td><td>「お父さん大嫌い！」</td></tr><tr><td>1.5〜15</td><td>なぜそうなったかを短く</td><td>30年、妻を責め続けた男</td></tr><tr><td>15〜45</td><td>圧が強まる（上司・家族・相手）</td><td>録音されていた怒鳴り声</td></tr><tr><td>45〜58</td><td>一言の返し、または転落</td><td>「ずっと、あなたが怖かった」</td></tr><tr><td>58〜60</td><td>余韻。次回予告は入れない</td><td>静かな絵で終わる</td></tr></tbody></table>
+<p>AI に渡す指示：</p>
+<pre><code class="language-markdown">【作品名】のショート台本を60秒で書いてください。
+- 主人公：【名前・年齢・仕事・性格】
+- 今回の出来事：【1行で】
+- 冒頭1.5秒は、この回で一番つらい瞬間のセリフから始める
+- 平和な場面だけで終わらせない。圧をかける相手を出す
+- 最後は主人公の一言で落とす。説明やまとめのナレーションは入れない
+- 出力：秒数｜場面｜セリフ／ナレーション の表</code></pre>
+<h3 id="長尺1020分の型">長尺（10〜20分）の型</h3>
+<p>1話を5〜8の場面に分け、場面ごとに「誰が・どこで・何が起きて・最後の一言」を決めてから台本にします。</p>
+<pre><code class="language-markdown">【作品名】第【N】話の台本を【10】分で書いてください。
+- あらすじ：【3行】
+- 場面は6つ。各場面に見出し（例：SCENE1 内定祝いの席）をつける
+- 1行＝1つの絵。各行に「話す人｜セリフ｜その絵の説明」を書く
+- ナレーションは状況説明だけ。気持ちはセリフで出す
+- 最後の場面は、次の話を見たくなる一言で終える</code></pre>
+<h2 id="絵のプロンプトテンプレ">絵のプロンプトテンプレ</h2>
+<p>一番の壁は「話が進むと顔が変わる」ことです。人物ごとに設定を1つの文に固定し、毎回まったく同じ文を貼ります。</p>
+<p><strong>1. 人物の設定を先に作る</strong>（作品ごとに1回）</p>
+<pre><code class="language-markdown">TAIZO: Japanese man, 62, short gray hair neatly combed, thin face, deep frown lines, no glasses, navy cardigan over white shirt.
+MISAKI: Japanese woman, 24, shoulder-length black hair, round eyes, light makeup, beige blouse.</code></pre>
+<ul><li><p>髪型・メガネの有無・服の色まで書く。メガネをかける人は作品で1人だけにすると見分けやすい</p></li><li><p>英語で書くと、毎回の揺れが小さくなります</p></li></ul>
+<p><strong>2. 基準画像を作って、毎回いっしょに渡す</strong></p>
+<p>人物ごとに正面の顔を1枚作り、気に入ったものを「基準画像」として保存します。新しいチャットでは、最初に基準画像を全部添えてから生成を始めます。</p>
+<p><strong>3. 1枚ごとの指示</strong></p>
+<pre><code class="language-markdown">【人物設定をそのまま貼る】
+Scene: 【どこで・何をしているか】
+Mood: 【不穏／張りつめた／静か など】
+Style: Japanese manga illustration, cinematic lighting, 16:9.
+Do not draw any text, letters, signs or logos in the image.
+Keep the same face, hairstyle and clothes as the reference images.</code></pre>
+<ul><li><p>文字は絵に入れない。崩れた文字が一番目立ちます。文字は編集で後から乗せる</p></li><li><p>1回で20枚ほど続けて頼み、まとめてダウンロードして確かめる</p></li></ul>
+<h2 id="声ttsの指示テンプレ">声（TTS）の指示テンプレ</h2>
+<p>声は「読む文」と「読み方の指示」を分けて渡します。指示を本文に混ぜると、AI がその指示まで読み上げてしまいます。</p>
+<p><strong>ナレーションの読み方の指示</strong>（声のスタイル欄に入れる）</p>
+<pre><code class="language-markdown">落ち着いた低めの男性ナレーション。サスペンスドラマの語り手として、文ごとに抑揚をはっきりつける。平板に読まない。場面の緊張に合わせて、間・強弱・速さを変える：不穏な場面は声を落としてゆっくり、怒鳴り合いの直後は張りつめた声で、転落の場面は重く沈んだ調子で。文末を毎回同じ調子で下げない。</code></pre>
+<p><strong>人物のセリフの指示の例</strong></p>
+<pre><code class="language-markdown">【役名】：【年齢・性別】。【性格】。このセリフは【怒鳴る／つぶやく／泣きそうに】言う。
+例）泰造：62歳の男性。頑固で声が大きい。このセリフは店員を見下すように、大声で言う。</code></pre>
+<ul><li><p>女性の役は「はっきり女性とわかる、澄んだ声」と書く。書かないと低い声になることがある</p></li><li><p>悪役は「機械的にならず、皮肉っぽく刺す言い方」と書くと生きる</p></li><li><p>無料枠は1日の回数が限られます。同じ声のセリフは10〜30行まとめて1回で録り、あとで1行ずつに切ります</p></li><li><p>切ったあとは、次の行の頭の音が混ざっていないか必ず聴く</p></li></ul>
+<h2 id="bgmの指示テンプレ">BGMの指示テンプレ</h2>
+<p>1作品に5曲あれば足ります。場面の空気ごとに1曲ずつ作り、全話で使い回します。</p>
+<table><thead><tr><th>曲</th><th>使う場面</th></tr></thead><tbody><tr><td>A 不穏</td><td>事件の前、静かな緊張</td></tr><tr><td>B 締めつけ</td><td>怒鳴り合い、追い詰められる</td></tr><tr><td>C 転落</td><td>すべてを失う瞬間</td></tr><tr><td>D 余韻</td><td>一人になったあと、反省</td></tr><tr><td>E 希望</td><td>最終話、小さな一歩</td></tr></tbody></table>
+<pre><code class="language-markdown">ドラマのBGMを作ってください。
+- 場面：【上の表の場面】
+- 楽器：【ピアノと弦楽器 など】
+- 歌と声は入れない。セリフの下で鳴らすので、主役にならない控えめな曲にする
+- 長さ：約3分。始まりと終わりは自然に繰り返せるように</code></pre>
+<p>編集では、BGM を声より十分小さくします。セリフが聞き取りにくいと、そこで離脱されます。</p>
+<h2 id="サムネabの型">サムネA/Bの型</h2>
+<p>サムネは新しく絵を作らず、本編の絵に文字を乗せて作ります。毎回2種類作り、反応を見て比べます。</p>
+<table><thead><tr><th></th><th>A：セリフで引く</th><th>B：状況・落差で引く</th></tr></thead><tbody><tr><td>絵</td><td>一番感情が出ている顔のアップ</td><td>対比になる2枚を左右に並べる</td></tr><tr><td>大きい文字</td><td>その回の一言（例：店長を呼べ！）</td><td>2つのセリフ（例：味噌汁は何度だ？／お父さん大嫌い！）</td></tr><tr><td>下の帯</td><td>何が起きたかを1行</td><td>作品のテーマを1行</td></tr></tbody></table>
+<ul><li><p>文字は白と黄色だけ。一番刺さる言葉を黄色にする</p></li><li><p>顔の上に文字を置かない</p></li><li><p>スマホで小さく表示しても読めるか、縮小して確かめる</p></li></ul>
+<h2 id="投稿文テンプレ">投稿文テンプレ</h2>
+<p>投稿文は、動画を作るたびに同じ形で1つのファイルにまとめます。予約するときは、そこからコピーするだけにします。</p>
+<pre><code class="language-markdown">【タイトルA】「【一番刺さるセリフ】」【何が起きたか】【作品名 第N話】
+【タイトルB】【状況・落差を1行で】【作品名 第N話】
+
+【説明欄】
+【あらすじ2〜3行】
+
+▼目次
+0:00 【場面1】
+1:12 【場面2】
+
+▼これまでのお話
+第1話：【URL】
+
+※この物語はフィクションです。登場する人物・団体は実在しません。
+※画像と音声の一部は AI で生成しています。
+
+【ハッシュタグ】#【作品名】 #【ジャンル】
+
+【固定コメント】
+【見た人に聞きたいこと（例：あなたなら、この場面で何と言いますか？）】</code></pre>
+<ul><li><p>タイトルは100文字以内。最初の20文字で中身が分かるようにする</p></li><li><p>目次（チャプター）は 0:00 から始める</p></li><li><p>フィクションと AI 生成であることは毎回書く</p></li></ul>
+<h2 id="失敗チェックリスト">失敗チェックリスト</h2>
+<p>書き出す前と予約する前に、上から順に確かめます。どれも私が一度はやった失敗です。</p>
+<p><strong>絵</strong></p>
+<ul><li data-checked="false"><p><input type="checkbox"> 主人公の顔・髪型・服が、前の場面と同じか</p></li><li data-checked="false"><p><input type="checkbox"> 脇役が主人公と同じ顔になっていないか</p></li><li data-checked="false"><p><input type="checkbox"> 絵の中に崩れた文字や、読める看板が入っていないか</p></li><li data-checked="false"><p><input type="checkbox"> 前の絵とまったく同じ絵が混ざっていないか</p></li><li data-checked="false"><p><input type="checkbox"> 場面に合わない人物（いないはずの人）が描かれていないか</p></li></ul>
+<p><strong>声</strong></p>
+<ul><li data-checked="false"><p><input type="checkbox"> セリフの終わりに、次のセリフの声が混ざっていないか</p></li><li data-checked="false"><p><input type="checkbox"> ナレーションが棒読みになっていないか（通して一度聴く）</p></li><li data-checked="false"><p><input type="checkbox"> 読み方の指示まで読み上げていないか</p></li></ul>
+<p><strong>動画と投稿</strong></p>
+<ul><li data-checked="false"><p><input type="checkbox"> 画面の下の方にテロップを置いていないか（アプリのボタンに隠れる）</p></li><li data-checked="false"><p><input type="checkbox"> 画面録画の頭やファイル名に、本名や個人情報が映っていないか</p></li><li data-checked="false"><p><input type="checkbox"> 目次の時間が、書き出した動画と合っているか</p></li><li data-checked="false"><p><input type="checkbox"> Instagram・TikTok 用に、ファイルの大きさが上限を超えていないか</p></li></ul>
+<h2 id="無料枠で1日を回すコツ">無料枠で1日を回すコツ</h2>
+<p>AI の生成には1日の上限があります。私は「上限を毎日使い切る」ことだけを決めて、あとは並べる順番で回しています。</p>
+<ol><li><p><strong>朝</strong>：台本を数話分まとめて作る（文章は上限がゆるい）</p></li><li><p><strong>昼</strong>：絵をまとめて頼む。待ち時間に、前の話の絵を確かめる</p></li><li><p><strong>夕方</strong>：声をまとめて録る。上限が戻る時刻に合わせて始める</p></li><li><p><strong>夜</strong>：編集・サムネ・投稿文。ここは AI の上限を使わない</p></li></ol>
+<ul><li><p>上限に当たったら、戻る時刻をメモして別の作業に移る。その場で待たない</p></li><li><p>1作品が終わったら、その日の残りの枠は次の作品の絵に回す</p></li><li><p>数字は1本・1日で判断しない。数本たまってから、伸びた型を残す</p></li></ul>
+<hr>
+<p>質問や「この部分をもっと詳しく」があれば、LINE でそのまま送ってください。このテンプレは、私のやり方が変わったら更新します。</p>
+
+</main>
+<script>
+document.querySelectorAll('pre').forEach(p=>{const bt=document.createElement('button');bt.textContent='コピー';bt.onclick=()=>{navigator.clipboard.writeText(p.querySelector('code').innerText).then(()=>{bt.textContent='コピーしました';setTimeout(()=>bt.textContent='コピー',1500)})};p.appendChild(bt)});
+</script>
+</body></html>
