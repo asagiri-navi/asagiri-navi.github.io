@@ -329,6 +329,15 @@ line-height: 1.8;
 }
 footer p { margin: 0 0 10px;}
 footer .co { font-size: 13px; color: var(--ink-soft); font-weight: 700;}
+/* 下に常に出すボタン（メーカーズジョブLPと同じ形） */
+body { padding-bottom: 92px; }
+.sticky{position:fixed;left:0;right:0;bottom:0;z-index:50;background:var(--surface);border-top:1px solid var(--line);box-shadow:0 -4px 14px rgba(0,0,0,.08);padding:10px 14px calc(10px + env(safe-area-inset-bottom));display:flex;gap:12px;align-items:center;justify-content:center}
+.sticky .t{font-size:12px;font-weight:900;line-height:1.4;color:var(--ink);flex:0 1 auto;min-width:0}
+.sticky .t span{display:block;font-weight:500;color:var(--note);font-size:11px}
+.sticky a{flex:none;background:var(--cta);color:var(--cta-ink);text-decoration:none;font-weight:900;font-size:15px;padding:12px 18px;border-radius:10px}
+@media(max-width:420px){.sticky .t{display:none}.sticky a{flex:1;text-align:center}}
+.sticky-risk{display:none}
+@media(max-width:420px){.sticky{flex-direction:column;gap:4px}.sticky-risk{display:block;font-size:10.5px;color:var(--note);line-height:1.3;text-align:center}}
 </style>
 </head>
 <body>
@@ -565,6 +574,12 @@ footer .co { font-size: 13px; color: var(--ink-soft); font-weight: 700;}
 <p>「FX取引高4年連続世界1位」は、ファイナンス・マグネイト社調べ（2022年〜2025年）に基づくDMM.com証券についての表記です。</p>
 <p>TOSSYが提供する差金決済取引には価格変動等のリスクがあり、元本保証はありません。場合によっては預けた資金以上の損失が生じる可能性があります。投資の判断は、ご自身の責任において行ってください。</p>
 </footer>
+</div>
+
+<div class="sticky">
+<div class="t">投資アプリ「TOSSY」（PR）<span>投資にはリスクがあり、元本保証はありません</span></div>
+<a href="https://px.a8.net/svt/ejp?a8mat=4BEPQ7+GO79E+1WP2+1HL85U" target="_blank" rel="noopener sponsored">公式サイトを見る →</a>
+<p class="sticky-risk">PR｜投資にはリスクがあり、元本保証はありません</p>
 </div>
 </body>
 </html>
