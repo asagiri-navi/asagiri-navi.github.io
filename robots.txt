@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://asagiri-navi.github.io/sitemap.xml
