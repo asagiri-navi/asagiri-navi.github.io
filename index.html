@@ -4,13 +4,13 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>あさぎり仕事とお金の厳選ナビ｜リンク集</title>
-<meta name="description" content="転職・投資・買取など、調べて良かったサービスだけを厳選紹介。Instagram @asagiri.navi のリンク集です。">
+<meta name="description" content="実家じまい、家の物の買取、転職、お金のこと。頼む前・申し込む前に見ておきたいことを、漫画と一緒にまとめています。広告を含みます。">
 <meta name="theme-color" content="#EEF0F7">
 <link rel="icon" href="icon.webp" type="image/webp">
 <link rel="apple-touch-icon" href="icon.webp">
 <link rel="canonical" href="https://asagiri-navi.github.io/">
 <meta property="og:title" content="あさぎり仕事とお金の厳選ナビ｜リンク集">
-<meta property="og:description" content="転職・投資・買取など、調べて良かったサービスだけを厳選紹介。">
+<meta property="og:description" content="実家じまい、家の物の買取、転職、お金のこと。頼む前に見ておきたいことをまとめています。">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://asagiri-navi.github.io/">
 <meta property="og:image" content="https://asagiri-navi.github.io/icon.webp">
@@ -210,54 +210,67 @@ footer p{margin:0}
 
 a:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
 
-/* ふわっと出す */
-@media (prefers-reduced-motion:no-preference){
-  .rise{opacity:0;transform:translateY(14px);animation:rise .7s cubic-bezier(.2,.7,.2,1) forwards}
-  header .rise:nth-child(2){animation-delay:.06s}
-  header .rise:nth-child(3){animation-delay:.12s}
-  header .rise:nth-child(4){animation-delay:.18s}
-  header .rise:nth-child(5){animation-delay:.24s}
-  header .rise:nth-child(6){animation-delay:.30s}
-  main.rise{animation-delay:.36s}
-  @keyframes rise{to{opacity:1;transform:none}}
-}
 @media (max-width:380px){
   h1{font-size:22px}
   .name{font-size:17.5px}
 }
+
+/* ---------- 2026-12-28 刷新：45歳以上でも読みやすい文字の大きさと、主役のカード ---------- */
+body{font-size:17px}
+.bio{font-size:16px}
+.jump a{font-size:15px;padding:10px 16px}
+.pr{font-size:14px;margin-top:22px}.pr b{font-size:13px}
+h2{font-size:22px}
+.sec-note,.kicker,.btn-note,.risk{font-size:14.5px;color:var(--ink-soft)}
+.name{font-size:21px}
+.desc,.video-title{font-size:16px}
+.btns{flex-direction:column}
+.btns a{justify-content:center;font-size:16px;padding:14px 16px}
+.btns .main{background:#C2410C}
+.video-list b,.shorts-list b{font-size:13px}.video-list span,.shorts-list span{font-size:14px}
+.shorts-list a{flex-basis:140px}
+.yt-ch,.shorts-head{font-size:15px}.yt-ch{padding:8px 0}
+footer,footer .links a{font-size:15px}
+header{padding:22px 0 0;display:grid;grid-template-columns:64px 1fr;gap:4px 14px;align-items:center;text-align:left}
+.avatar{width:64px;height:64px;margin:0;box-shadow:0 0 0 3px rgba(255,255,255,.75)}
+.overline{display:none}
+h1{font-size:21px}h1 small{padding-left:0}
+.bio,.jump{grid-column:1/-1;max-width:none;margin:8px 0 0}
+.jump{justify-content:flex-start}
+.pr{margin-top:14px;padding:8px 12px;text-align:left}
+#sns .sns{justify-content:flex-start}
+#jikka{margin-top:14px}
+.feature{display:block;background:#22324F;color:#fff;text-decoration:none;border-radius:var(--radius);overflow:hidden;box-shadow:0 22px 44px -22px rgba(34,50,79,.8)}
+.feature img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+.feature-body{display:block;padding:22px 20px 22px}
+.feature-title{display:block;font-size:26px;font-weight:700;line-height:1.4;word-break:auto-phrase}
+.feature-desc{display:block;font-size:16.5px;margin-top:8px;color:#DDE3EE}
+.feature-go{display:block;margin-top:18px;padding:16px;border-radius:12px;background:#fff;color:#22324F;font-size:18px;font-weight:700;text-align:center}
+.feature-go i{font-style:normal}
+.fold{margin:4px 0 14px;border-radius:var(--radius);background:var(--card);padding:0 16px}
+.fold summary{padding:16px 4px;font-size:16px;font-weight:700;cursor:pointer}
+.fold[open]{padding-bottom:16px}
+summary:focus-visible,button:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
 </style>
 </head>
 <body>
 <div class="wrap">
 
 <header>
-  <img class="avatar rise" src="icon.webp" width="112" height="112" alt="asagiri のアイコン">
-  <p class="overline rise">asagiri navi</p>
-  <h1 class="rise"><small>あさぎり</small>仕事とお金の厳選ナビ</h1>
-  <p class="bio rise">転職・投資・買取など、調べて良かったサービスだけを紹介しています。製造業・ITエンジニアの転職はマンガで解説。</p>
-  <div class="sns rise">
-  <a class="ig" href="https://www.instagram.com/asagiri.navi/" target="_blank" rel="noopener" aria-label="Instagram @asagiri.navi を開く">
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5.5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r=".6" fill="currentColor"/></svg>
-    @asagiri.navi<span>フォローする</span>
-  </a>
-  <a class="ig yt" href="https://www.youtube.com/@%E3%81%82%E3%81%95%E3%81%8E%E3%82%8A%E4%BB%95%E4%BA%8B%E3%81%A8%E3%81%8A%E9%87%91%E3%81%AE%E5%8E%B3%E9%81%B8%E3%83%8A%E3%83%93" target="_blank" rel="noopener" aria-label="YouTube あさぎり仕事とお金の厳選ナビ を開く">
-    <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="1.5" y="5" width="21" height="14" rx="4.2" fill="currentColor"/><path d="M10 9.2v5.6l4.8-2.8z" fill="#C4302B"/></svg>
-    YouTube<span>チャンネル登録</span>
-  </a>
-  <a class="ig tt" href="https://www.tiktok.com/@asagirinavi" target="_blank" rel="noopener" aria-label="TikTok @asagirinavi を開く">
-    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.6 3c.3 2.3 1.7 3.8 4 4v2.8c-1.4.1-2.7-.3-4-1.1v6.1c0 3.9-3.4 6.4-6.9 5.5C6.2 19.5 5 15 7.5 12.4c1.2-1.3 3-1.9 4.8-1.6v2.9c-.6-.2-1.3-.2-1.9 0-1.4.5-2 2.2-1.2 3.5.9 1.5 3.3 1.4 4-.4.2-.4.2-.9.2-1.3V3h3.2z"/></svg>
-    @asagirinavi<span>フォローする</span>
-  </a>
-  </div>
-  <ul class="jump rise">
-    <li><a href="#video">動画</a></li>
-    <li><a href="#career">転職・キャリア</a></li>
+  <img class="avatar" src="icon.webp" width="112" height="112" alt="asagiri のアイコン">
+  <p class="overline">asagiri navi</p>
+  <h1><small>あさぎり</small>仕事とお金の厳選ナビ</h1>
+  <p class="bio">実家の片づけ、家の物の買取、転職、お金のこと。頼む前に見ておきたいことを、漫画と一緒にまとめています。</p>
+  <ul class="jump">
+    <li><a href="#jikka">実家の片づけ</a></li>
+    <li><a href="#video">漫画</a></li>
+    <li><a href="#life">売る</a></li>
+    <li><a href="#career">転職</a></li>
     <li><a href="#money">お金・投資</a></li>
-    <li><a href="#life">暮らし・買取</a></li>
   </ul>
 </header>
 
-<main class="rise">
+<main>
 <p class="pr"><b>PR</b>このページにはアフィリエイト広告を含みます。各サービスの詳細・条件は、リンク先の公式ページでご確認ください。</p>
 
 <!--
@@ -268,50 +281,58 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
   カテゴリを足すときは section を複製し、上の .jump にもリンクを1行足す。
 -->
 
-<!--
-  ▼ 動画を足すとき：.video-list に button を1つ足す（data-id は YouTube の動画ID）。ショートは .shorts-list に a を1つ足す。
-  一番上に表示するのは、最初の button（aria-current="true"）。
--->
+<!-- ▼ 動画を足すとき：.player の中の .video-list に button を1つ足す（data-id は YouTube の動画ID） -->
+<section id="jikka">
+  <a class="feature" href="jikka-jimai/" data-ev="top_jikka">
+    <img src="jikka-jimai/assets/01.webp" width="1400" height="788" alt="段ボールでいっぱいになった、古い家の玄関と廊下">
+    <span class="feature-body">
+      <span class="feature-title">実家と家の物、どう片づける？</span>
+      <span class="feature-desc">最初の1社で決める前に。売る物を先に分けて、残りの量で見積もりを比べます。</span>
+      <span class="feature-go">実家じまいの順番を見る <i>→</i></span>
+    </span>
+  </a>
+</section>
+
 <section id="video">
-  <div class="sec-head"><span class="num">▶</span><h2>製造業の転職マンガ（動画）</h2></div>
-  <p class="sec-note">製造業で長く働いてきた人たちの、転職の物語。タップで再生します。どの話もフィクションです。</p>
-
-  <button class="video-main" id="video-main" type="button" aria-label="動画を再生する">
-    <img id="video-main-img" src="https://i.ytimg.com/vi/HCQxEbNXx2U/hqdefault.jpg" alt="" width="480" height="360">
-    <span class="play" aria-hidden="true"></span>
-  </button>
-  <p class="video-title" id="video-title">第1話　「工場勤務、ですね？」保全ひと筋25年の49歳</p>
-
-  <div class="video-list" id="video-list">
-    <button type="button" data-id="HCQxEbNXx2U" aria-current="true"><img src="https://i.ytimg.com/vi/HCQxEbNXx2U/mqdefault.jpg" alt="" loading="lazy"><b>第1話</b><span>「工場勤務、ですね？」保全ひと筋25年の49歳</span></button>
-    <button type="button" data-id="3iImQ3tady4"><img src="https://i.ytimg.com/vi/3iImQ3tady4/mqdefault.jpg" alt="" loading="lazy"><b>第2話</b><span>「細かすぎる」と煙たがられた品質管理28年の52歳</span></button>
-    <button type="button" data-id="3hQw_rr_vFw"><img src="https://i.ytimg.com/vi/3hQw_rr_vFw/mqdefault.jpg" alt="" loading="lazy"><b>第3話</b><span>工場閉鎖を通告された55歳</span></button>
-    <button type="button" data-id="JH5ygOESDcw"><img src="https://i.ytimg.com/vi/JH5ygOESDcw/mqdefault.jpg" alt="" loading="lazy"><b>第4話</b><span>給料4割減を提示された精密研削35年の58歳</span></button>
-    <button type="button" data-id="Tc6x59tm7Gk"><img src="https://i.ytimg.com/vi/Tc6x59tm7Gk/mqdefault.jpg" alt="" loading="lazy"><b>第5話</b><span>20年夜勤を続けたプレスラインの48歳</span></button>
-    <button type="button" data-id="pzFEdUUmFoY"><img src="https://i.ytimg.com/vi/pzFEdUUmFoY/mqdefault.jpg" alt="" loading="lazy"><b>第6話</b><span>単身赴任8年、生産技術の45歳</span></button>
-    <button type="button" data-id="aSIGuc-3uFI"><img src="https://i.ytimg.com/vi/aSIGuc-3uFI/mqdefault.jpg" alt="" loading="lazy"><b>第7話</b><span>正社員登用を見送られた、期間工10年の38歳</span></button>
-    <button type="button" data-id="XxPOgPpCjH4"><img src="https://i.ytimg.com/vi/XxPOgPpCjH4/mqdefault.jpg" alt="" loading="lazy"><b>第8話</b><span>育休明けに"補助"へ回された、機械設計の42歳</span></button>
-    <button type="button" data-id="DoxA323QvRo"><img src="https://i.ytimg.com/vi/DoxA323QvRo/mqdefault.jpg" alt="" loading="lazy"><b>第9話</b><span>社長の息子が継いで居場所をなくした、工場長の50歳</span></button>
-    <button type="button" data-id="MUhfMQKhzNQ"><img src="https://i.ytimg.com/vi/MUhfMQKhzNQ/mqdefault.jpg" alt="" loading="lazy"><b>第10話</b><span>検査データの書き換えを頼まれた、品質保証の44歳</span></button>
+  <div class="sec-head"><h2>漫画で見る、50代からの暮らし</h2></div>
+  <p class="sec-note">タップで再生します。どの話もフィクションです。</p>
+  <!-- ▼ 公開したら .video-list を作って足す：実家じまい（制作番号 ep103）、30年分のフィギュアを手放す（ep102） -->
+  <div class="player">
+    <button class="video-main" type="button" data-id="S7q5v_xdx20" aria-label="動画を再生する">
+      <img src="https://i.ytimg.com/vi/S7q5v_xdx20/hqdefault.jpg" alt="" width="480" height="360">
+      <span class="play" aria-hidden="true"></span>
+    </button>
+    <p class="video-title">57歳で酒蔵の蔵人になると、どんな生活になるのか？</p>
   </div>
-  <h3 class="shorts-head">ショート（1分で見どころ）</h3>
-  <div class="shorts-list">
-    <a href="https://youtube.com/shorts/ncOJKsfCE9U" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/ncOJKsfCE9U/hqdefault.jpg" alt="" loading="lazy"><b>第1話</b><span>「この3番のモーター、ベアリングが鳴いてます」</span></a>
-    <a href="https://youtube.com/shorts/fBESh7jkeFE" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/fBESh7jkeFE/hqdefault.jpg" alt="" loading="lazy"><b>第2話</b><span>「出荷した不良は、ゼロです」</span></a>
-    <a href="https://youtube.com/shorts/PIELDdyTRQs" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/PIELDdyTRQs/hqdefault.jpg" alt="" loading="lazy"><b>第3話</b><span>30年通った工場が閉鎖。55歳の手帳</span></a>
-    <a href="https://youtube.com/shorts/t4CMqGsyxQ8" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/t4CMqGsyxQ8/hqdefault.jpg" alt="" loading="lazy"><b>第4話</b><span>「……4割減。あの腕で、ですか」</span></a>
-    <a href="https://youtube.com/shorts/JO00Di_q5xY" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/JO00Di_q5xY/hqdefault.jpg" alt="" loading="lazy"><b>第5話</b><span>夜勤明け、赤信号で眠っていた48歳</span></a>
-    <a href="https://youtube.com/shorts/Q8Z8eG3OExM" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/Q8Z8eG3OExM/hqdefault.jpg" alt="" loading="lazy"><b>第6話</b><span>「息子が中学生のうちに家に帰りたい」</span></a>
-    <a href="https://youtube.com/shorts/1ADXpsri5Rs" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/1ADXpsri5Rs/hqdefault.jpg" alt="" loading="lazy"><b>第7話</b><span>「どこにでも入れる人が一番欲しい」</span></a>
-    <a href="https://youtube.com/shorts/hC9pSXsFfUw" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/hC9pSXsFfUw/hqdefault.jpg" alt="" loading="lazy"><b>第8話</b><span>「時間は、相談しましょう。腕は、相談できないから」</span></a>
-    <a href="https://youtube.com/shorts/AfKMPyRfCfw" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/AfKMPyRfCfw/hqdefault.jpg" alt="" loading="lazy"><b>第9話</b><span>「坂本さんは『工場をまとめてきた人』なんです」</span></a>
-    <a href="https://youtube.com/shorts/xJANbOavf4U" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/xJANbOavf4U/hqdefault.jpg" alt="" loading="lazy"><b>第10話</b><span>「測った数字を変えない人が欲しい」</span></a>
+  <a class="yt-ch" href="https://www.youtube.com/@%E3%81%82%E3%81%95%E3%81%8E%E3%82%8A%E4%BB%95%E4%BA%8B%E3%81%A8%E3%81%8A%E9%87%91%E3%81%AE%E5%8E%B3%E9%81%B8%E3%83%8A%E3%83%93" target="_blank" rel="noopener">YouTube チャンネルでほかの漫画も見る →</a>
+</section>
+
+<section id="life">
+  <div class="sec-head"><h2>家の物を売る</h2></div>
+  <p class="sec-note">箱に詰めて送る宅配買取。着物の出張買取は<a href="jikka-jimai/#sell">実家じまいのページ</a>にあります。</p>
+
+  <div class="card t-life">
+    <span class="kicker">宅配買取</span>
+    <span class="name">エコスタイル</span>
+    <span class="desc">箱に詰めて送るだけの宅配買取。査定は無料。</span>
+    <div class="btns">
+      <a class="main" href="https://px.a8.net/svt/ejp?a8mat=4BIHVT+44UFK2+5YEC+5YJRM" target="_blank" rel="sponsored noopener">公式サイトで無料査定を申し込む <i>→</i></a>
+      <a class="sub" href="https://asagiri-navi.github.io/ecostyle-lp/">マンガで見る <i>→</i></a>
+    </div>
   </div>
-  <a class="yt-ch" href="https://www.youtube.com/@%E3%81%82%E3%81%95%E3%81%8E%E3%82%8A%E4%BB%95%E4%BA%8B%E3%81%A8%E3%81%8A%E9%87%91%E3%81%AE%E5%8E%B3%E9%81%B8%E3%83%8A%E3%83%93" target="_blank" rel="noopener">YouTube チャンネルで全話を見る →</a>
+
+  <div class="card t-life">
+    <span class="kicker">宅配買取</span>
+    <span class="name">ゲーム・トレカ・フィギュア・スマホ</span>
+    <span class="desc">送料と返送料の条件を2社で比べてから、箱に詰めて送れます。</span>
+    <div class="btns">
+      <a class="main" href="https://asagiri-navi.github.io/takuhai-kaitori/">条件を比べて選ぶ <i>→</i></a>
+    </div>
+  </div>
 </section>
 
 <section id="career">
-  <div class="sec-head"><span class="num">01</span><h2>転職・キャリア</h2></div>
+  <div class="sec-head"><h2>転職・キャリア</h2></div>
   <p class="sec-note">製造業・ITエンジニア向けの無料キャリア相談。マンガで流れが分かります。</p>
 
   <div class="card t-career">
@@ -334,6 +355,44 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
       <a class="sub" href="https://asagiri-navi.github.io/techgo-lp/">マンガと対象チェック <i>→</i></a>
     </div>
   </div>
+
+
+  <details class="fold">
+    <summary>製造業の転職マンガを見る（全10話）</summary>
+    <p class="sec-note">製造業で長く働いてきた人たちの物語。どの話もフィクションです。</p>
+    <div class="player">
+      <button class="video-main" type="button" data-id="HCQxEbNXx2U" aria-label="動画を再生する">
+        <img src="https://i.ytimg.com/vi/HCQxEbNXx2U/hqdefault.jpg" alt="" width="480" height="360" loading="lazy">
+        <span class="play" aria-hidden="true"></span>
+      </button>
+      <p class="video-title">第1話　「工場勤務、ですね？」保全ひと筋25年の49歳</p>
+      <div class="video-list">
+    <button type="button" data-id="HCQxEbNXx2U" aria-current="true"><img src="https://i.ytimg.com/vi/HCQxEbNXx2U/mqdefault.jpg" alt="" loading="lazy"><b>第1話</b><span>「工場勤務、ですね？」保全ひと筋25年の49歳</span></button>
+    <button type="button" data-id="3iImQ3tady4"><img src="https://i.ytimg.com/vi/3iImQ3tady4/mqdefault.jpg" alt="" loading="lazy"><b>第2話</b><span>「細かすぎる」と煙たがられた品質管理28年の52歳</span></button>
+    <button type="button" data-id="3hQw_rr_vFw"><img src="https://i.ytimg.com/vi/3hQw_rr_vFw/mqdefault.jpg" alt="" loading="lazy"><b>第3話</b><span>工場閉鎖を通告された55歳</span></button>
+    <button type="button" data-id="JH5ygOESDcw"><img src="https://i.ytimg.com/vi/JH5ygOESDcw/mqdefault.jpg" alt="" loading="lazy"><b>第4話</b><span>給料4割減を提示された精密研削35年の58歳</span></button>
+    <button type="button" data-id="Tc6x59tm7Gk"><img src="https://i.ytimg.com/vi/Tc6x59tm7Gk/mqdefault.jpg" alt="" loading="lazy"><b>第5話</b><span>20年夜勤を続けたプレスラインの48歳</span></button>
+    <button type="button" data-id="pzFEdUUmFoY"><img src="https://i.ytimg.com/vi/pzFEdUUmFoY/mqdefault.jpg" alt="" loading="lazy"><b>第6話</b><span>単身赴任8年、生産技術の45歳</span></button>
+    <button type="button" data-id="aSIGuc-3uFI"><img src="https://i.ytimg.com/vi/aSIGuc-3uFI/mqdefault.jpg" alt="" loading="lazy"><b>第7話</b><span>正社員登用を見送られた、期間工10年の38歳</span></button>
+    <button type="button" data-id="XxPOgPpCjH4"><img src="https://i.ytimg.com/vi/XxPOgPpCjH4/mqdefault.jpg" alt="" loading="lazy"><b>第8話</b><span>育休明けに"補助"へ回された、機械設計の42歳</span></button>
+    <button type="button" data-id="DoxA323QvRo"><img src="https://i.ytimg.com/vi/DoxA323QvRo/mqdefault.jpg" alt="" loading="lazy"><b>第9話</b><span>社長の息子が継いで居場所をなくした、工場長の50歳</span></button>
+    <button type="button" data-id="MUhfMQKhzNQ"><img src="https://i.ytimg.com/vi/MUhfMQKhzNQ/mqdefault.jpg" alt="" loading="lazy"><b>第10話</b><span>検査データの書き換えを頼まれた、品質保証の44歳</span></button>
+      </div>
+    </div>
+    <h3 class="shorts-head">ショート（1分で見どころ）</h3>
+    <div class="shorts-list">
+    <a href="https://youtube.com/shorts/ncOJKsfCE9U" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/ncOJKsfCE9U/hqdefault.jpg" alt="" loading="lazy"><b>第1話</b><span>「この3番のモーター、ベアリングが鳴いてます」</span></a>
+    <a href="https://youtube.com/shorts/fBESh7jkeFE" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/fBESh7jkeFE/hqdefault.jpg" alt="" loading="lazy"><b>第2話</b><span>「出荷した不良は、ゼロです」</span></a>
+    <a href="https://youtube.com/shorts/PIELDdyTRQs" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/PIELDdyTRQs/hqdefault.jpg" alt="" loading="lazy"><b>第3話</b><span>30年通った工場が閉鎖。55歳の手帳</span></a>
+    <a href="https://youtube.com/shorts/t4CMqGsyxQ8" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/t4CMqGsyxQ8/hqdefault.jpg" alt="" loading="lazy"><b>第4話</b><span>「……4割減。あの腕で、ですか」</span></a>
+    <a href="https://youtube.com/shorts/JO00Di_q5xY" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/JO00Di_q5xY/hqdefault.jpg" alt="" loading="lazy"><b>第5話</b><span>夜勤明け、赤信号で眠っていた48歳</span></a>
+    <a href="https://youtube.com/shorts/Q8Z8eG3OExM" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/Q8Z8eG3OExM/hqdefault.jpg" alt="" loading="lazy"><b>第6話</b><span>「息子が中学生のうちに家に帰りたい」</span></a>
+    <a href="https://youtube.com/shorts/1ADXpsri5Rs" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/1ADXpsri5Rs/hqdefault.jpg" alt="" loading="lazy"><b>第7話</b><span>「どこにでも入れる人が一番欲しい」</span></a>
+    <a href="https://youtube.com/shorts/hC9pSXsFfUw" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/hC9pSXsFfUw/hqdefault.jpg" alt="" loading="lazy"><b>第8話</b><span>「時間は、相談しましょう。腕は、相談できないから」</span></a>
+    <a href="https://youtube.com/shorts/AfKMPyRfCfw" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/AfKMPyRfCfw/hqdefault.jpg" alt="" loading="lazy"><b>第9話</b><span>「坂本さんは『工場をまとめてきた人』なんです」</span></a>
+    <a href="https://youtube.com/shorts/xJANbOavf4U" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/xJANbOavf4U/hqdefault.jpg" alt="" loading="lazy"><b>第10話</b><span>「測った数字を変えない人が欲しい」</span></a>
+  </div>
+  </details>
 
 <!-- ▼ A8 承認待ち（2026-11-28 申請）。承認されたら、そのカードだけコメントの外に出し、A8_xxx を A8 の広告リンクに替える
   <div class="card t-career">
@@ -385,7 +444,7 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
 </section>
 
 <section id="money">
-  <div class="sec-head"><span class="num">02</span><h2>お金・投資</h2></div>
+  <div class="sec-head"><h2>お金・投資</h2></div>
   <p class="sec-note">金融サービスは、リスクを理解した上で公式ページの説明をよく読んでからご利用ください。</p>
 
   <div class="card t-money">
@@ -399,31 +458,25 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
   </div>
   <p class="risk">※投資には価格変動等のリスクがあり、元本が保証されるものではありません。</p>
 </section>
+</main>
 
-<section id="life">
-  <div class="sec-head"><span class="num">03</span><h2>暮らし・買取</h2></div>
-  <p class="sec-note">使わなくなったブランド品やゲーム、フィギュアなどの宅配買取。</p>
-
-  <div class="card t-life">
-    <span class="kicker">宅配買取</span>
-    <span class="name">エコスタイル</span>
-    <span class="desc">箱に詰めて送るだけの宅配買取。査定は無料。</span>
-    <div class="btns">
-      <a class="main" href="https://px.a8.net/svt/ejp?a8mat=4BIHVT+44UFK2+5YEC+5YJRM" target="_blank" rel="sponsored noopener">公式サイトで無料査定を申し込む <i>→</i></a>
-      <a class="sub" href="https://asagiri-navi.github.io/ecostyle-lp/">マンガで見る <i>→</i></a>
-    </div>
-  </div>
-
-  <div class="card t-life">
-    <span class="kicker">宅配買取</span>
-    <span class="name">ゲーム・トレカ・フィギュア・スマホ</span>
-    <span class="desc">送料と返送料の条件を2社で比べてから、箱に詰めて送れます。</span>
-    <div class="btns">
-      <a class="main" href="https://asagiri-navi.github.io/takuhai-kaitori/">条件を比べて選ぶ <i>→</i></a>
-    </div>
+<section id="sns">
+  <div class="sec-head"><h2>SNSで漫画の続きを見る</h2></div>
+  <div class="sns">
+  <a class="ig" href="https://www.instagram.com/asagiri.navi/" target="_blank" rel="noopener" aria-label="Instagram @asagiri.navi を開く">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5.5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r=".6" fill="currentColor"/></svg>
+    @asagiri.navi<span>フォローする</span>
+  </a>
+  <a class="ig yt" href="https://www.youtube.com/@%E3%81%82%E3%81%95%E3%81%8E%E3%82%8A%E4%BB%95%E4%BA%8B%E3%81%A8%E3%81%8A%E9%87%91%E3%81%AE%E5%8E%B3%E9%81%B8%E3%83%8A%E3%83%93" target="_blank" rel="noopener" aria-label="YouTube あさぎり仕事とお金の厳選ナビ を開く">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="1.5" y="5" width="21" height="14" rx="4.2" fill="currentColor"/><path d="M10 9.2v5.6l4.8-2.8z" fill="#C4302B"/></svg>
+    YouTube<span>チャンネル登録</span>
+  </a>
+  <a class="ig tt" href="https://www.tiktok.com/@asagirinavi" target="_blank" rel="noopener" aria-label="TikTok @asagirinavi を開く">
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.6 3c.3 2.3 1.7 3.8 4 4v2.8c-1.4.1-2.7-.3-4-1.1v6.1c0 3.9-3.4 6.4-6.9 5.5C6.2 19.5 5 15 7.5 12.4c1.2-1.3 3-1.9 4.8-1.6v2.9c-.6-.2-1.3-.2-1.9 0-1.4.5-2 2.2-1.2 3.5.9 1.5 3.3 1.4 4-.4.2-.4.2-.9.2-1.3V3h3.2z"/></svg>
+    @asagirinavi<span>フォローする</span>
+  </a>
   </div>
 </section>
-</main>
 
 <footer>
   <div class="links">
@@ -441,23 +494,24 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
 
 </div>
 <script>
-(function(){
-  var main=document.getElementById("video-main"),img=document.getElementById("video-main-img"),
-      title=document.getElementById("video-title"),list=document.getElementById("video-list");
-  if(!main||!list)return;
-  var cur=list.querySelector('[aria-current="true"]');
+document.querySelectorAll(".player").forEach(function(p){
+  var main=p.querySelector(".video-main"),title=p.querySelector(".video-title"),list=p.querySelector(".video-list");
   function play(id){
-    main.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&rel=0&playsinline=1" title="YouTube 動画" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>';
+    var f=document.createElement("iframe");
+    f.src="https://www.youtube-nocookie.com/embed/"+id+"?autoplay=1&rel=0&playsinline=1";
+    f.title="YouTube 動画";f.allow="autoplay; encrypted-media; picture-in-picture";f.allowFullscreen=true;
+    main.replaceChildren(f);
   }
-  main.addEventListener("click",function(){ if(!main.querySelector("iframe")) play(cur.dataset.id); });
-  list.addEventListener("click",function(e){
+  main.addEventListener("click",function(){ if(!main.querySelector("iframe")) play(main.dataset.id); });
+  if(list) list.addEventListener("click",function(e){
     var b=e.target.closest("button"); if(!b)return;
-    cur.removeAttribute("aria-current"); b.setAttribute("aria-current","true"); cur=b;
+    var c=list.querySelector('[aria-current="true"]'); if(c)c.removeAttribute("aria-current");
+    b.setAttribute("aria-current","true"); main.dataset.id=b.dataset.id;
     title.textContent=b.querySelector("b").textContent+"　"+b.querySelector("span").textContent;
-    play(b.dataset.id);
-    main.scrollIntoView({behavior:"smooth",block:"center"});
+    play(b.dataset.id); main.scrollIntoView({behavior:"smooth",block:"center"});
   });
-})();
+});
+document.addEventListener("click",function(e){var a=e.target.closest("[data-ev]");if(a&&window.gtag)gtag("event",a.dataset.ev)});
 </script>
 </body>
 </html>
